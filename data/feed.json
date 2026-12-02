@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:04:38.818171+00:00",
+  "generated": "2026-12-02T16:55:51.943878+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,22 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Mary’s Magnificent God",
+          "link": "https://feed.desiringgod.org/link/18331/17310930/marys-magnificent-god",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171202-en-mary-s-magnificent-god.mp3?ts=1775501353&year=2026",
+          "summary": "The only people whose soul can truly magnify the Lord are people like Elizabeth and Mary. So, this Advent, imitate their lowliness and cheerful humility.",
+          "duration": "00:03:05",
+          "date": "2026-12-02T10:00:00+00:00"
+        },
+        {
+          "title": "Prepare the Way",
+          "link": "https://feed.desiringgod.org/link/18331/17310931/prepare-the-way",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171201-en-prepare-the-way.mp3?ts=1775501177&year=2026",
+          "summary": "This Advent, bend the efforts of your imagination to make the wonder of Jesus’s arrival visible for your children.",
+          "duration": "00:03:16",
+          "date": "2026-12-01T10:00:00+00:00"
+        },
         {
           "title": "The Triumphant Shame of the Cross",
           "link": "https://feed.desiringgod.org/link/18331/17310932/the-triumphant-shame-of-the-cross",
@@ -46,25 +62,9 @@
           "summary": "Our salvation is as secure as Christ’s priesthood is indestructible. His deity and resurrection from the dead secure his indestructible priesthood for us.",
           "duration": "00:02:30",
           "date": "2026-11-26T10:00:00+00:00"
-        },
-        {
-          "title": "Glorify God by Giving Thanks",
-          "link": "https://feed.desiringgod.org/link/18331/17310937/glorify-god-by-giving-thanks",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20181125-en-glorify-god-by-giving-thanks.mp3?ts=1776715504&year=2026",
-          "summary": "A life that gives glory to God for his grace and a life of deepest gladness are the same life. And what makes them one is thankfulness.",
-          "duration": "00:02:52",
-          "date": "2026-11-25T10:00:00+00:00"
-        },
-        {
-          "title": "Hold Fast to Your Hope",
-          "link": "https://feed.desiringgod.org/link/18331/17310938/hold-fast-to-your-hope",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20181124-en-hold-fast-to-your-hope.mp3?ts=1776715767&year=2026",
-          "summary": "When Christ died for us, he did not buy the freedom from having to hold fast, but the enabling power to hold fast.",
-          "duration": "00:03:03",
-          "date": "2026-11-24T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:34.881317+00:00",
+      "fetched": "2026-12-02T16:55:44.875498+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-12T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:37.945541+00:00",
+      "fetched": "2026-12-02T16:55:50.916603+00:00",
       "error": null
     },
     {
@@ -131,6 +131,22 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Generosity and Power",
+          "link": "http://podcast.gospelinlife.com/e/generosity-and-power-1796150071/",
+          "audio": "https://mcdn.podbean.com/mf/web/n5u5eg27m9sfudvh/261202_GenerosityAndPower.mp3",
+          "summary": "Zacchaeus is not simply a rich man; he is a tax collector — which, in that subjugated, conquered country, meant he had a lot of power. But the Bible is primarily not about money, power, and everything else; it’s primarily about Jesus. Once we see what the text tells us about Jesus, we come to understand the rest. In…",
+          "duration": "2182",
+          "date": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "title": "Generosity and Wealth (Part 2)",
+          "link": "http://podcast.gospelinlife.com/e/generosity-and-wealth-part-2-1796055747/",
+          "audio": "https://mcdn.podbean.com/mf/web/zxpfnuijxdmhtina/261201_GenerosityAndWealthPart2.mp3",
+          "summary": "Today is GivingTuesday! Help us reach our goal to raise $250,000, which will go to start work in translating sermons by Dr. Keller into Russian, Korean, Arabic, Japanese and Hindi in the coming year. Your GivingTuesday gift will help us start new translation teams for these next five languages and help us reach…",
+          "duration": "2081",
+          "date": "2026-12-01T11:00:00+00:00"
+        },
         {
           "title": "Generosity and Wealth (Part 1)",
           "link": "http://podcast.gospelinlife.com/e/generosity-and-wealth-part-1-1795192918/",
@@ -162,25 +178,9 @@
           "summary": "There are people who relationally owe you. They owe you because of how they’ve treated you. You might demand something from them, or you might keep it inside and hold it against them. But that’s not being generous. Because to be generous means you release. It’s possible to be generous with your money and not at all…",
           "duration": "2531",
           "date": "2026-11-23T11:00:00+00:00"
-        },
-        {
-          "title": "Generosity and God’s Grace",
-          "link": "http://podcast.gospelinlife.com/e/generosity-and-god-s-grace/",
-          "audio": "https://mcdn.podbean.com/mf/web/ax3hfh89fhyaeaw6/261120_GenerosityAndGodsGrace.mp3",
-          "summary": "As soon as someone says “generosity,” you probably think money. But according to the Bible, generosity is more radical than money. The Bible teaches that generosity should be pervasive in all parts of our lives. Money is only part of it. It’s possible to be financially generous and not radically generous. Because…",
-          "duration": "2157",
-          "date": "2026-11-20T11:00:00+00:00"
-        },
-        {
-          "title": "I Am the I Am",
-          "link": "http://podcast.gospelinlife.com/e/i-am-the-i-am/",
-          "audio": "https://mcdn.podbean.com/mf/web/yyc37vhqzv4axwpj/261118_IAmTheIAm.mp3",
-          "summary": "The more we hear about Jesus, the more we’re faced with an important question: who do we actually think Jesus is? Many of us tend to sit on the fence without choosing one side or the other—we may not want to declare that he really is the Son of God, but neither do we want to call him a liar. But Jesus himself says we…",
-          "duration": "2206",
-          "date": "2026-11-18T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:38.081775+00:00",
+      "fetched": "2026-12-02T16:55:51.202453+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Search Me, O God",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/search-me-o-god",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/41d9bdd0-58ae-4861-8674-b4d400db1459/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "When we invite the Lord to search our heart, He shows us who we truly are—fully known and completely loved.",
+          "duration": "117",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
         {
           "title": "Content in Every Season",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/content-in-every-season",
@@ -236,17 +244,9 @@
           "summary": "We can give thanks in all circumstances not just because of what He's done but because of who He is.",
           "duration": "177",
           "date": "2026-11-26T05:00:00+00:00"
-        },
-        {
-          "title": "Thanks in Everything",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/thanks-in-everything",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/a5bdcc98-22e1-4289-a35a-b4b200cbe313/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "Gratitude isn't pretending things are fine—it's lifting our eyes from the trouble to the One who reigns above it.",
-          "duration": "118",
-          "date": "2026-11-25T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:38.324079+00:00",
+      "fetched": "2026-12-02T16:55:51.400308+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Knowing the Creator",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/2/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1202_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-02T08:00:00+00:00"
+        },
         {
           "title": "The Pre-Existent Word",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/1/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-11-26T08:00:00+00:00"
-        },
-        {
-          "title": "Living the Truth",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/11/25/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1125_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-11-25T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:38.615586+00:00",
+      "fetched": "2026-12-02T16:55:51.807028+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Steadfast Love (Job 10:12)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20176782-steadfast-love-job-10-12.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20176782-steadfast-love-job-10-12.mp3",
+          "summary": "In this episode of Pray the Word on Job 10:12, David Platt praises God for all the good he provides in his care for us. Explore more content from Radical.",
+          "duration": "265",
+          "date": "2026-12-02T08:00:00+00:00"
+        },
         {
           "title": "A Holy Word (Job 6:10)",
           "link": "https://www.buzzsprout.com/112848/episodes/20176654-a-holy-word-job-6-10.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Esther 6:1, David Platt encourages us to trust that God is working in our waiting in unseen ways. Explore more content from Radical.",
           "duration": "357",
           "date": "2026-11-26T08:00:00+00:00"
-        },
-        {
-          "title": "Stewarding Today’s Opportunities (Esther 4:14)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20167935-stewarding-today-s-opportunities-esther-4-14.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20167935-stewarding-today-s-opportunities-esther-4-14.mp3",
-          "summary": "In this episode of Pray the Word on Esther 4:14, David Platt calls us to steward the specific opportunities God has given us today. Explore more content from Radical.",
-          "duration": "298",
-          "date": "2026-11-25T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:38.763571+00:00",
+      "fetched": "2026-12-02T16:55:51.901819+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-02T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-01T10:04:38.818091+00:00",
+      "fetched": "2026-12-02T16:55:51.943811+00:00",
       "error": null
     }
   ]
