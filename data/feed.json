@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T16:55:51.943878+00:00",
+  "generated": "2026-12-03T21:05:02.183413+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "The Long-Awaited Visitation",
+          "link": "https://feed.desiringgod.org/link/18331/17310929/the-long-awaited-visitation",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171203-en-the-long-awaited-visitation.mp3?ts=1775501477&year=2026",
+          "summary": "For the mind of faith, a promised act of God is as good as done.",
+          "duration": "00:02:18",
+          "date": "2026-12-03T10:00:00+00:00"
+        },
         {
           "title": "Mary’s Magnificent God",
           "link": "https://feed.desiringgod.org/link/18331/17310930/marys-magnificent-god",
@@ -54,17 +62,9 @@
           "summary": "The whole duty of the Christian can be summed up in this: feel, think, and act in a way that will make God look as great as he really is.",
           "duration": "00:02:53",
           "date": "2026-11-27T10:00:00+00:00"
-        },
-        {
-          "title": "Jesus Prays for Us",
-          "link": "https://feed.desiringgod.org/link/18331/17310936/jesus-prays-for-us",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20181126-en-jesus-prays-for-us.mp3?ts=1776715847&year=2026",
-          "summary": "Our salvation is as secure as Christ’s priesthood is indestructible. His deity and resurrection from the dead secure his indestructible priesthood for us.",
-          "duration": "00:02:30",
-          "date": "2026-11-26T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:44.875498+00:00",
+      "fetched": "2026-12-03T21:04:58.226145+00:00",
       "error": null
     },
     {
@@ -73,6 +73,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "listen",
       "items": [
+        {
+          "title": "How to Worship at Chick-fil-A",
+          "link": "https://feed.desiringgod.org/link/10715/17554961/how-to-worship-at-chick-fil-a",
+          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/17967/media/44b0bcdf-53c6-473e-b93f-dfeb69431ca2/20261203-en-how-to-worship-at-chick-fil-a.mp3?ts=1794938144",
+          "summary": "How can we make much of God in the mundane? Pastor John illustrates our glad-hearted treasuring of God even in small moments.",
+          "duration": "00:12:39",
+          "date": "2026-12-03T11:00:00+00:00"
+        },
         {
           "title": "Can a Faithful Church Close?",
           "link": "https://feed.desiringgod.org/link/10715/17543468/can-a-faithful-church-close",
@@ -112,17 +120,9 @@
           "summary": "Was Jesus’s grief at Lazarus’s tomb over his friend’s death or the response of the mourners? Pastor John explains how Jesus’s perfect emotions captured his indignation over unbelief.",
           "duration": "00:13:26",
           "date": "2026-11-16T11:00:00+00:00"
-        },
-        {
-          "title": "Scrolling the Soul Shallow",
-          "link": "https://feed.desiringgod.org/link/10715/17522724/scrolling-the-soul-shallow",
-          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/17921/media/fdb56762-3713-464b-afa7-058d5be19407/20261112-en-scrolling-the-soul-shallow.mp3?ts=1793025525",
-          "summary": "Entertainment swamps nearly all of life in triviality. So, how can we resist the tide and embrace a wholehearted, soul-satisfying pursuit of God?",
-          "duration": "00:13:27",
-          "date": "2026-11-12T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:50.916603+00:00",
+      "fetched": "2026-12-03T21:05:01.306721+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-11-23T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:51.202453+00:00",
+      "fetched": "2026-12-03T21:05:01.427365+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Nothing to Hide",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/nothing-to-hide",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/e1722c3a-268c-49e0-bffc-b4d400da60a2/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "God’s love isn’t bound to our perfection. Even as works in progress, we can stand boldly before Him.",
+          "duration": "112",
+          "date": "2026-12-03T05:00:00+00:00"
+        },
         {
           "title": "Search Me, O God",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/search-me-o-god",
@@ -236,17 +244,9 @@
           "summary": "As we tend to our faith, the way we speak and act toward others becomes a reflection of Christ.",
           "duration": "140",
           "date": "2026-11-27T05:00:00+00:00"
-        },
-        {
-          "title": "The Motivation for Gratitude",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-motivation-for-gratitude",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/c58316a0-72f1-46f6-92c8-b4b200cbe9eb/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "We can give thanks in all circumstances not just because of what He's done but because of who He is.",
-          "duration": "177",
-          "date": "2026-11-26T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:51.400308+00:00",
+      "fetched": "2026-12-03T21:05:01.698436+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Challenging God’s Authority",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/3/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1203_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-03T08:00:00+00:00"
+        },
         {
           "title": "Knowing the Creator",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/2/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-11-27T08:00:00+00:00"
-        },
-        {
-          "title": "Why Give?",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/11/26/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1126_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-11-26T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:51.807028+00:00",
+      "fetched": "2026-12-03T21:05:01.971121+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "In His Hands (Job 12:10)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20176880-in-his-hands-job-12-10.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20176880-in-his-hands-job-12-10.mp3",
+          "summary": "In this episode of Pray the Word on Job 12:10, David Platt encourages us to glorify God with every breath he grants. Explore more content from Radical.",
+          "duration": "285",
+          "date": "2026-12-03T08:00:00+00:00"
+        },
         {
           "title": "Steadfast Love (Job 10:12)",
           "link": "https://www.buzzsprout.com/112848/episodes/20176782-steadfast-love-job-10-12.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Esther 7:10, David Platt exhorts us to live for others instead of ourselves and to love God above all. Explore more content from Radical.",
           "duration": "295",
           "date": "2026-11-27T08:00:00+00:00"
-        },
-        {
-          "title": "Waiting in Faith (Esther 6:1)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20167994-waiting-in-faith-esther-6-1.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20167994-waiting-in-faith-esther-6-1.mp3",
-          "summary": "In this episode of Pray the Word on Esther 6:1, David Platt encourages us to trust that God is working in our waiting in unseen ways. Explore more content from Radical.",
-          "duration": "357",
-          "date": "2026-11-26T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:51.901819+00:00",
+      "fetched": "2026-12-03T21:05:02.126829+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-02T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-02T16:55:51.943811+00:00",
+      "fetched": "2026-12-03T21:05:02.183333+00:00",
       "error": null
     }
   ]
