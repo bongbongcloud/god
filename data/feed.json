@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T21:05:02.183413+00:00",
+  "generated": "2026-12-04T10:44:31.191496+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -64,7 +64,7 @@
           "date": "2026-11-27T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:04:58.226145+00:00",
+      "fetched": "2026-12-04T10:44:25.087478+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-16T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:01.306721+00:00",
+      "fetched": "2026-12-04T10:44:29.586753+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-11-23T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:01.427365+00:00",
+      "fetched": "2026-12-04T10:44:30.051510+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Pointing to Jesus",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/pointing-to-jesus",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/edb34429-e085-4501-8423-b4d400db2cf4/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "When we share the gospel, the Holy Spirit gives us the words to say and opens the hearts of those who listen.",
+          "duration": "209",
+          "date": "2026-12-04T05:00:00+00:00"
+        },
         {
           "title": "Nothing to Hide",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/nothing-to-hide",
@@ -236,17 +244,9 @@
           "summary": "We don't have to live in anxiety over the future—because in Him, our future is already secured.",
           "duration": "163",
           "date": "2026-11-28T05:00:00+00:00"
-        },
-        {
-          "title": "A Quiet Witness",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/a-quiet-witness",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/c2bdcd7b-9487-4c8b-a4eb-b4b200cc0624/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "As we tend to our faith, the way we speak and act toward others becomes a reflection of Christ.",
-          "duration": "140",
-          "date": "2026-11-27T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:01.698436+00:00",
+      "fetched": "2026-12-04T10:44:30.358224+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Children of God",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/4/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1204_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-04T08:00:00+00:00"
+        },
         {
           "title": "Challenging God’s Authority",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/3/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-11-28T08:00:00+00:00"
-        },
-        {
-          "title": "Through His Mercy",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/11/27/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1127_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:01.971121+00:00",
+      "fetched": "2026-12-04T10:44:30.886555+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Can We Be Pure? (Job 15:14)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20177173-can-we-be-pure-job-15-14.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20177173-can-we-be-pure-job-15-14.mp3",
+          "summary": "In this episode of Pray the Word on Job 15:14, David Platt explains how Jesus' life, death, and resurrection made our righteousness possible. Explore more content from Radical.",
+          "duration": "380",
+          "date": "2026-12-04T08:00:00+00:00"
+        },
         {
           "title": "In His Hands (Job 12:10)",
           "link": "https://www.buzzsprout.com/112848/episodes/20176880-in-his-hands-job-12-10.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Esther 9:28, David Platt points to God's faithfulness throughout history, reminding us to trust him today. Explore more content from Radical.",
           "duration": "285",
           "date": "2026-11-28T08:00:00+00:00"
-        },
-        {
-          "title": "The Path of Godliness (Esther 7:10)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20168083-the-path-of-godliness-esther-7-10.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20168083-the-path-of-godliness-esther-7-10.mp3",
-          "summary": "In this episode of Pray the Word on Esther 7:10, David Platt exhorts us to live for others instead of ourselves and to love God above all. Explore more content from Radical.",
-          "duration": "295",
-          "date": "2026-11-27T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:02.126829+00:00",
+      "fetched": "2026-12-04T10:44:31.083294+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-02T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-03T21:05:02.183333+00:00",
+      "fetched": "2026-12-04T10:44:31.191413+00:00",
       "error": null
     }
   ]
