@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T10:44:31.191496+00:00",
+  "generated": "2026-12-05T02:58:48.291268+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "For God’s Little People",
+          "link": "https://feed.desiringgod.org/link/18331/17310928/for-gods-little-people",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171204-en-for-god-s-little-people.mp3?ts=1775501544&year=2026",
+          "summary": "Do not think, because you experience adversity, that the hand of the Lord is shortened.",
+          "duration": "00:04:01",
+          "date": "2026-12-04T10:00:00+00:00"
+        },
         {
           "title": "The Long-Awaited Visitation",
           "link": "https://feed.desiringgod.org/link/18331/17310929/the-long-awaited-visitation",
@@ -54,17 +62,9 @@
           "summary": "At the root of all ingratitude is the love of one’s own greatness. But genuine gratitude glorifies God because it admits that we need him.",
           "duration": "00:03:16",
           "date": "2026-11-28T10:00:00+00:00"
-        },
-        {
-          "title": "How to Magnify God",
-          "link": "https://feed.desiringgod.org/link/18331/17310935/how-to-magnify-god",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20181127-en-how-to-magnify-god.mp3?ts=1776715884&year=2026",
-          "summary": "The whole duty of the Christian can be summed up in this: feel, think, and act in a way that will make God look as great as he really is.",
-          "duration": "00:02:53",
-          "date": "2026-11-27T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:25.087478+00:00",
+      "fetched": "2026-12-05T02:58:44.355158+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-16T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:29.586753+00:00",
+      "fetched": "2026-12-05T02:58:47.295655+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Joy in God’s Plan",
+          "link": "http://podcast.gospelinlife.com/e/joy-in-god-s-plan/",
+          "audio": "https://mcdn.podbean.com/mf/web/8uiibqrpdzgvqqyi/261204_JoyInGodsPlan.mp3",
+          "summary": "No matter who we are, we all face hardships in life. The question is: how do we get through them without breaking? In the Book of Philippians, the apostle Paul gives us an answer we might not expect. Whether things are going well or poorly for us, it’s the way we define life that determines whether we stand or fall.…",
+          "duration": "2109",
+          "date": "2026-12-04T11:00:00+00:00"
+        },
         {
           "title": "Generosity and Power",
           "link": "http://podcast.gospelinlife.com/e/generosity-and-power-1796150071/",
@@ -170,17 +178,9 @@
           "summary": "Luke 14 is all about guests and hosts and parties. The Bible considers generosity to be radical, deeply unselfish living in every area of life. There are many kinds of currencies besides money. We come now to one that is underestimated in importance. It’s the area of hospitality. In three sections, Luke 14 shows us…",
           "duration": "2539",
           "date": "2026-11-25T11:00:00+00:00"
-        },
-        {
-          "title": "Generosity and Relationships",
-          "link": "http://podcast.gospelinlife.com/e/generosity-and-relationships-1795191957/",
-          "audio": "https://mcdn.podbean.com/mf/web/z4kmttkvphu8g7je/261123_GenerosityAndRelationships.mp3",
-          "summary": "There are people who relationally owe you. They owe you because of how they’ve treated you. You might demand something from them, or you might keep it inside and hold it against them. But that’s not being generous. Because to be generous means you release. It’s possible to be generous with your money and not at all…",
-          "duration": "2531",
-          "date": "2026-11-23T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:30.051510+00:00",
+      "fetched": "2026-12-05T02:58:47.413524+00:00",
       "error": null
     },
     {
@@ -246,7 +246,7 @@
           "date": "2026-11-28T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:30.358224+00:00",
+      "fetched": "2026-12-05T02:58:47.554994+00:00",
       "error": null
     },
     {
@@ -312,7 +312,7 @@
           "date": "2026-11-28T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:30.886555+00:00",
+      "fetched": "2026-12-05T02:58:47.793810+00:00",
       "error": null
     },
     {
@@ -378,7 +378,7 @@
           "date": "2026-11-28T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:31.083294+00:00",
+      "fetched": "2026-12-05T02:58:48.105199+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-02T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-04T10:44:31.191413+00:00",
+      "fetched": "2026-12-05T02:58:48.291196+00:00",
       "error": null
     }
   ]
