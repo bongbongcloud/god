@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T05:59:15.826512+00:00",
+  "generated": "2026-12-10T09:51:54.643259+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Two Kinds of Opposition to Jesus",
+          "link": "https://feed.desiringgod.org/link/18331/17310923/two-kinds-of-opposition-to-jesus",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171209-en-two-kinds-of-opposition-to-jesus.mp3?ts=1775566797&year=2026",
+          "summary": "Let this Christmas be the time when you ponder what it means — what it costs — to worship and follow Jesus, the Messiah.",
+          "duration": "00:03:14",
+          "date": "2026-12-09T10:00:00+00:00"
+        },
         {
           "title": "Bethlehem’s Supernatural Star",
           "link": "https://feed.desiringgod.org/link/18331/17310924/bethlehems-supernatural-star",
@@ -54,17 +62,9 @@
           "summary": "For the mind of faith, a promised act of God is as good as done.",
           "duration": "00:02:18",
           "date": "2026-12-03T10:00:00+00:00"
-        },
-        {
-          "title": "Mary’s Magnificent God",
-          "link": "https://feed.desiringgod.org/link/18331/17310930/marys-magnificent-god",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171202-en-mary-s-magnificent-god.mp3?ts=1775501353&year=2026",
-          "summary": "The only people whose soul can truly magnify the Lord are people like Elizabeth and Mary. So, this Advent, imitate their lowliness and cheerful humility.",
-          "duration": "00:03:05",
-          "date": "2026-12-02T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:08.678468+00:00",
+      "fetched": "2026-12-10T09:51:52.535184+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-19T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:14.138326+00:00",
+      "fetched": "2026-12-10T09:51:53.642993+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Imitating the Incarnation",
+          "link": "http://podcast.gospelinlife.com/e/imitating-the-incarnation-1796827793/",
+          "audio": "https://mcdn.podbean.com/mf/web/x8wsg6y6jrmcewu4/261209_ImitatingTheIncarnation.mp3",
+          "summary": "The Book of Philippians gives us one of the fullest pictures of who Jesus is and what he did: God himself, born into a human body to serve us even to the point of death on the cross. More than that, it shows us why he did it. But God is not content for us to simply hear about his innermost motives and thoughts. He…",
+          "duration": "2512",
+          "date": "2026-12-09T14:49:53+00:00"
+        },
         {
           "title": "Be Humble and Make Peace",
           "link": "http://podcast.gospelinlife.com/e/be-humble-and-make-peace/",
@@ -170,17 +178,9 @@
           "summary": "According to the Bible, generosity is about way more than your money. But of course, it does also mean being generous with your money. In Luke 18, we see one of the more famous places in the Bible where Jesus talks about money. This is in his interaction with one who’s called the rich young ruler. In Jesus’…",
           "duration": "2404",
           "date": "2026-11-30T11:00:00+00:00"
-        },
-        {
-          "title": "Generosity and Ministry",
-          "link": "http://podcast.gospelinlife.com/e/generosity-and-ministry-1795192543/",
-          "audio": "https://mcdn.podbean.com/mf/web/eqhfqfupmepgh5p6/261127_GenerosityAndMinistry.mp3",
-          "summary": "There are different currencies of generosity. And we come now to a very important, non-financial currency. It’s being generous with our time, our talents, our gifts. What I like about this passage in Luke is that it gets us deeper into the subject of how to develop the heart generosity. Where does that come from, a…",
-          "duration": "2837",
-          "date": "2026-11-27T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:14.762682+00:00",
+      "fetched": "2026-12-10T09:51:53.918052+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "The Real Gain",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-real-gain",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/143d0e5f-48de-4fc5-9456-b4d400dafc90/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "The things of this world will never satisfy. Our gain is found in a life with Him and the peace He freely offers.",
+          "duration": "153",
+          "date": "2026-12-10T05:00:00+00:00"
+        },
         {
           "title": "Be Strong and Courageous",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/be-strong-and-courageous",
@@ -236,17 +244,9 @@
           "summary": "When we share the gospel, the Holy Spirit gives us the words to say and opens the hearts of those who listen.",
           "duration": "209",
           "date": "2026-12-04T05:00:00+00:00"
-        },
-        {
-          "title": "Nothing to Hide",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/nothing-to-hide",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/e1722c3a-268c-49e0-bffc-b4d400da60a2/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "God’s love isn’t bound to our perfection. Even as works in progress, we can stand boldly before Him.",
-          "duration": "112",
-          "date": "2026-12-03T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:14.988727+00:00",
+      "fetched": "2026-12-10T09:51:54.203912+00:00",
       "error": null
     },
     {
@@ -255,6 +255,22 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Don’t Tire of What’s Good",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/10/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1210_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "title": "An Inside Job",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/9/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1209_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
         {
           "title": "Growing in Contentment",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/8/2026/",
@@ -294,25 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-04T08:00:00+00:00"
-        },
-        {
-          "title": "Challenging God’s Authority",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/3/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1203_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-03T08:00:00+00:00"
-        },
-        {
-          "title": "Knowing the Creator",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/2/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1202_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-02T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:15.566221+00:00",
+      "fetched": "2026-12-10T09:51:54.489075+00:00",
       "error": null
     },
     {
@@ -321,6 +321,22 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Strength in the Struggle (Job 30:20)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20185284-strength-in-the-struggle-job-30-20.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20185284-strength-in-the-struggle-job-30-20.mp3",
+          "summary": "In this episode of Pray the Word on Job 30:20, David Platt reminds us that God is always working for our good according to his wisdom. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
+          "duration": "430",
+          "date": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "title": "Held in His Sight (Job 29:1–5)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20181584-held-in-his-sight-job-29-1-5.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20181584-held-in-his-sight-job-29-1-5.mp3",
+          "summary": "In this episode of Pray the Word on Job 29:1–5, David Platt reminds us that God is always watching over us, especially on hard days. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
+          "duration": "421",
+          "date": "2026-12-09T08:00:00+00:00"
+        },
         {
           "title": "Beyond Understanding (Job 26:14)",
           "link": "https://www.buzzsprout.com/112848/episodes/20181508-beyond-understanding-job-26-14.mp3",
@@ -360,25 +376,9 @@
           "summary": "In this episode of Pray the Word on Job 15:14, David Platt explains how Jesus' life, death, and resurrection made our righteousness possible. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "441",
           "date": "2026-12-04T08:00:00+00:00"
-        },
-        {
-          "title": "In His Hands (Job 12:10)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20176880-in-his-hands-job-12-10.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20176880-in-his-hands-job-12-10.mp3",
-          "summary": "In this episode of Pray the Word on Job 12:10, David Platt encourages us to glorify God with every breath he grants. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together.…",
-          "duration": "346",
-          "date": "2026-12-03T08:00:00+00:00"
-        },
-        {
-          "title": "Steadfast Love (Job 10:12)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20176782-steadfast-love-job-10-12.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20176782-steadfast-love-job-10-12.mp3",
-          "summary": "In this episode of Pray the Word on Job 10:12, David Platt praises God for all the good he provides in his care for us. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together.…",
-          "duration": "326",
-          "date": "2026-12-02T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:15.747228+00:00",
+      "fetched": "2026-12-10T09:51:54.617559+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-09T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T05:59:15.826437+00:00",
+      "fetched": "2026-12-10T09:51:54.643181+00:00",
       "error": null
     }
   ]
