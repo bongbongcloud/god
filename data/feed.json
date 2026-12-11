@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T09:51:54.643259+00:00",
+  "generated": "2026-12-11T11:00:24.851553+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Gold, Frankincense, and Myrrh",
+          "link": "https://feed.desiringgod.org/link/18331/17310922/gold-frankincense-and-myrrh",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171210-en-gold-frankincense-and-myrrh.mp3?ts=1775566867&year=2026",
+          "summary": "Giving gifts to Christ is like fasting — going without something to show that Christ is more valuable than what you are going without.",
+          "duration": "00:03:45",
+          "date": "2026-12-10T10:00:00+00:00"
+        },
         {
           "title": "Two Kinds of Opposition to Jesus",
           "link": "https://feed.desiringgod.org/link/18331/17310923/two-kinds-of-opposition-to-jesus",
@@ -54,17 +62,9 @@
           "summary": "Do not think, because you experience adversity, that the hand of the Lord is shortened.",
           "duration": "00:04:01",
           "date": "2026-12-04T10:00:00+00:00"
-        },
-        {
-          "title": "The Long-Awaited Visitation",
-          "link": "https://feed.desiringgod.org/link/18331/17310929/the-long-awaited-visitation",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171203-en-the-long-awaited-visitation.mp3?ts=1775501477&year=2026",
-          "summary": "For the mind of faith, a promised act of God is as good as done.",
-          "duration": "00:02:18",
-          "date": "2026-12-03T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:52.535184+00:00",
+      "fetched": "2026-12-11T11:00:18.835581+00:00",
       "error": null
     },
     {
@@ -73,6 +73,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "listen",
       "items": [
+        {
+          "title": "Are Calvinists Careless with Sin?",
+          "link": "https://feed.desiringgod.org/link/10715/17567057/are-calvinists-careless-with-sin",
+          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/17987/media/6f631600-7d3a-4635-851d-e1d120e9b0c4/20261210-en-are-calvinists-careless-with-sin.mp3?ts=1795130646",
+          "summary": "Do the doctrines of grace make Calvinists careless with sin? John Piper shows how the doctrine of the saints’ perseverance fosters both assurance and vigilance.",
+          "duration": "00:14:27",
+          "date": "2026-12-10T11:00:00+00:00"
+        },
         {
           "title": "Is Sex Dirty?",
           "link": "https://feed.desiringgod.org/link/10715/17559748/is-sex-dirty",
@@ -112,17 +120,9 @@
           "summary": "Scrupulosity questions whether we’ve done enough to please God. Pastor John offers a strategy for resisting intrusive thoughts and trusting Christ’s blood.",
           "duration": "00:15:25",
           "date": "2026-11-23T11:00:00+00:00"
-        },
-        {
-          "title": "Are My Prayers Selfish?",
-          "link": "https://feed.desiringgod.org/link/10715/17529148/are-my-prayers-selfish",
-          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/17942/media/474ac50d-5bd5-45fa-aee0-b81d97953b38/20261119-en-are-my-prayers-selfish.mp3?ts=1793196936",
-          "summary": "How do we know if we’re praying according to God’s will? Pastor John distinguishes unfaithful, selfish prayer from God-honoring, faithful prayer.",
-          "duration": "00:11:44",
-          "date": "2026-11-19T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:53.642993+00:00",
+      "fetched": "2026-12-11T11:00:23.557625+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-11-30T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:53.918052+00:00",
+      "fetched": "2026-12-11T11:00:23.710095+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Free to Give",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/free-to-give",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/f5225f83-aa98-4d30-bb57-b4d400db44be/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "Security isn’t found in wealth—it’s found in generosity and open-handed trust in Him.",
+          "duration": "132",
+          "date": "2026-12-11T05:00:00+00:00"
+        },
         {
           "title": "The Real Gain",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-real-gain",
@@ -236,17 +244,9 @@
           "summary": "We serve a God fierce enough to win battles and tender enough to sing over us.",
           "duration": "147",
           "date": "2026-12-05T05:00:00+00:00"
-        },
-        {
-          "title": "Pointing to Jesus",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/pointing-to-jesus",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/edb34429-e085-4501-8423-b4d400db2cf4/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "When we share the gospel, the Holy Spirit gives us the words to say and opens the hearts of those who listen.",
-          "duration": "209",
-          "date": "2026-12-04T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:54.203912+00:00",
+      "fetched": "2026-12-11T11:00:23.951296+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Growing Under God’s Word",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/11/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1211_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-11T08:00:00+00:00"
+        },
         {
           "title": "Don’t Tire of What’s Good",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/10/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-05T08:00:00+00:00"
-        },
-        {
-          "title": "Children of God",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/4/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1204_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-04T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:54.489075+00:00",
+      "fetched": "2026-12-11T11:00:24.445830+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Rescued By Mercy (Job 33:29–30)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20200355-rescued-by-mercy-job-33-29-30.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20200355-rescued-by-mercy-job-33-29-30.mp3",
+          "summary": "In this episode of Pray the Word on Job 33:29–30, David Platt explains how God, in his mercy, restores us from sin to himself. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
+          "duration": "428",
+          "date": "2026-12-11T08:00:00+00:00"
+        },
         {
           "title": "Strength in the Struggle (Job 30:20)",
           "link": "https://www.buzzsprout.com/112848/episodes/20185284-strength-in-the-struggle-job-30-20.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Job 17:9, David Platt encourages us to hold fast to the Word so we can grow in holiness amidst hard days. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "294",
           "date": "2026-12-05T08:00:00+00:00"
-        },
-        {
-          "title": "Can We Be Pure? (Job 15:14)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20177173-can-we-be-pure-job-15-14.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20177173-can-we-be-pure-job-15-14.mp3",
-          "summary": "In this episode of Pray the Word on Job 15:14, David Platt explains how Jesus' life, death, and resurrection made our righteousness possible. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "441",
-          "date": "2026-12-04T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:54.617559+00:00",
+      "fetched": "2026-12-11T11:00:24.725252+00:00",
       "error": null
     },
     {
@@ -387,6 +387,14 @@
       "speaker": "Costi Hinn",
       "kind": "listen",
       "items": [
+        {
+          "title": "Getting to the Heart of Obedience | Costi Hinn + Ginger Hubbard",
+          "link": "https://www.buzzsprout.com/1447756/episodes/20251854-getting-to-the-heart-of-obedience-costi-hinn-ginger-hubbard.mp3",
+          "audio": "https://www.buzzsprout.com/1447756/episodes/20251854-getting-to-the-heart-of-obedience-costi-hinn-ginger-hubbard.mp3",
+          "summary": "Are you teaching your children to obey for the right reasons, or simply training them to respond to your warnings and reactions? In this video, Costi Hinn and Ginger Hubbard discuss the difference between behavior modification and biblical parenting that addresses the heart. Ginger Hubbard's Resources:…",
+          "duration": "1263",
+          "date": "2026-12-10T14:00:00+00:00"
+        },
         {
           "title": "How Can God Be Just and Still Forgive Sinners?",
           "link": "https://www.buzzsprout.com/1447756/episodes/20221952-how-can-god-be-just-and-still-forgive-sinners.mp3",
@@ -418,17 +426,9 @@
           "summary": "Just because we cannot see a solution doesn't mean God lacks the power or resources to accomplish it. In this episode, Costi Hinn explores three truths about God's omnipotence and why we can trust His power even when His purposes are difficult to understand.",
           "duration": "1292",
           "date": "2026-11-16T10:00:00+00:00"
-        },
-        {
-          "title": "You Are Never Beyond the Reach of God",
-          "link": "https://www.buzzsprout.com/1447756/episodes/20084950-you-are-never-beyond-the-reach-of-god.mp3",
-          "audio": "https://www.buzzsprout.com/1447756/episodes/20084950-you-are-never-beyond-the-reach-of-god.mp3",
-          "summary": "There is nowhere you can go, nothing you can face, and no situation you can encounter where God is absent. His omnipresence is a source of comfort for believers, reminding us that we are never beyond His reach. In this episode, Costi Hinn explains how God's presence provides security and calls us to live with…",
-          "duration": "1090",
-          "date": "2026-11-09T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T09:51:54.643181+00:00",
+      "fetched": "2026-12-11T11:00:24.851468+00:00",
       "error": null
     }
   ]
