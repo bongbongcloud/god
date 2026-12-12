@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T11:00:24.851553+00:00",
+  "generated": "2026-12-12T11:19:15.769709+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,22 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Replacing the Shadows",
+          "link": "https://feed.desiringgod.org/link/18331/17310920/replacing-the-shadows",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171212-en-replacing-the-shadows.mp3?ts=1775567160&year=2026",
+          "summary": "Jesus came to orient all our attention on himself, ministering for us first on Calvary as our final Sacrifice and then in heaven as our final Priest.",
+          "duration": "00:02:19",
+          "date": "2026-12-12T10:00:00+00:00"
+        },
+        {
+          "title": "Why Jesus Came",
+          "link": "https://feed.desiringgod.org/link/18331/17310921/why-jesus-came",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171211-en-why-jesus-came.mp3?ts=1775566941&year=2026",
+          "summary": "In dying, Christ de-fanged the devil. How? By covering all our sin. This means that Satan has no legitimate grounds to accuse us before God.",
+          "duration": "00:05:33",
+          "date": "2026-12-11T10:00:00+00:00"
+        },
         {
           "title": "Gold, Frankincense, and Myrrh",
           "link": "https://feed.desiringgod.org/link/18331/17310922/gold-frankincense-and-myrrh",
@@ -46,25 +62,9 @@
           "summary": "The key that unlocks the treasure chest of God’s peace is faith in the promises of God.",
           "duration": "00:03:58",
           "date": "2026-12-06T10:00:00+00:00"
-        },
-        {
-          "title": "No Detour from Calvary",
-          "link": "https://feed.desiringgod.org/link/18331/17310927/no-detour-from-calvary",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171205-en-no-detour-from-calvary.mp3?ts=1775501884&year=2026",
-          "summary": "God could have seen to it that Jesus have a room at his birth. But that would have been a detour off the Calvary road.",
-          "duration": "00:03:20",
-          "date": "2026-12-05T10:00:00+00:00"
-        },
-        {
-          "title": "For God’s Little People",
-          "link": "https://feed.desiringgod.org/link/18331/17310928/for-gods-little-people",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171204-en-for-god-s-little-people.mp3?ts=1775501544&year=2026",
-          "summary": "Do not think, because you experience adversity, that the hand of the Lord is shortened.",
-          "duration": "00:04:01",
-          "date": "2026-12-04T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:18.835581+00:00",
+      "fetched": "2026-12-12T11:19:09.021255+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-23T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:23.557625+00:00",
+      "fetched": "2026-12-12T11:19:12.919393+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Found in Him",
+          "link": "http://podcast.gospelinlife.com/e/found-in-him/",
+          "audio": "https://mcdn.podbean.com/mf/web/nvrbjijgv5j4bwbj/261211_FoundInHim.mp3",
+          "summary": "Today, we live in what could be called a “résumé society”—one where we get into college, enter our career field, and gain influence by focusing on our worthwhile accomplishments. But this approach often leads to us weighing our worth as human beings with the same things. Whether it’s our money, education, popularity,…",
+          "duration": "2075",
+          "date": "2026-12-11T11:00:00+00:00"
+        },
         {
           "title": "Imitating the Incarnation",
           "link": "http://podcast.gospelinlife.com/e/imitating-the-incarnation-1796827793/",
@@ -170,17 +178,9 @@
           "summary": "Today is GivingTuesday! Help us reach our goal to raise $250,000, which will go to start work in translating sermons by Dr. Keller into Russian, Korean, Arabic, Japanese and Hindi in the coming year. Your GivingTuesday gift will help us start new translation teams for these next five languages and help us reach…",
           "duration": "2081",
           "date": "2026-12-01T11:00:00+00:00"
-        },
-        {
-          "title": "Generosity and Wealth (Part 1)",
-          "link": "http://podcast.gospelinlife.com/e/generosity-and-wealth-part-1-1795192918/",
-          "audio": "https://mcdn.podbean.com/mf/web/xnrm3nn6zj64ymus/261130_GenerosityAndWealth.mp3",
-          "summary": "According to the Bible, generosity is about way more than your money. But of course, it does also mean being generous with your money. In Luke 18, we see one of the more famous places in the Bible where Jesus talks about money. This is in his interaction with one who’s called the rich young ruler. In Jesus’…",
-          "duration": "2404",
-          "date": "2026-11-30T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:23.710095+00:00",
+      "fetched": "2026-12-12T11:19:13.105751+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Trusting the One Who Calls",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/trusting-the-one-who-calls",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/5dc85b42-75c6-4ebf-b26f-b4d400da8d28/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "Faith is following where the Lord leads even when we can’t see the road ahead.",
+          "duration": "199",
+          "date": "2026-12-12T05:00:00+00:00"
+        },
         {
           "title": "Free to Give",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/free-to-give",
@@ -236,17 +244,9 @@
           "summary": "Advent is a beautiful reminder that God loved us enough to live among us. See omnystudio.com/listener for privacy information.",
           "duration": "119",
           "date": "2026-12-06T05:00:00+00:00"
-        },
-        {
-          "title": "He Sings Over Us",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/he-sings-over-us",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/a8e15115-df38-42fa-8a56-b4d400db328f/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "We serve a God fierce enough to win battles and tender enough to sing over us.",
-          "duration": "147",
-          "date": "2026-12-05T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:23.951296+00:00",
+      "fetched": "2026-12-12T11:19:15.124385+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Perfect Justice",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/12/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1212_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-12T08:00:00+00:00"
+        },
         {
           "title": "Growing Under God’s Word",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/11/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-06T08:00:00+00:00"
-        },
-        {
-          "title": "He Humbled Himself",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/5/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1205_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-05T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:24.445830+00:00",
+      "fetched": "2026-12-12T11:19:15.565214+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Using Wise Words (Job 35:16)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20200412-using-wise-words-job-35-16.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20200412-using-wise-words-job-35-16.mp3",
+          "summary": "In this episode of Pray the Word on Job 35:16, David Platt encourages us to guard our words so that we might be wise and glorify God. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
+          "duration": "343",
+          "date": "2026-12-12T08:00:00+00:00"
+        },
         {
           "title": "Rescued By Mercy (Job 33:29–30)",
           "link": "https://www.buzzsprout.com/112848/episodes/20200355-rescued-by-mercy-job-33-29-30.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Job 19:23–27, David Platt reminds us that our living Redeemer gives us eternal hope amid suffering. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "459",
           "date": "2026-12-06T08:00:00+00:00"
-        },
-        {
-          "title": "Growing in Holiness (Job 17:9)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20177218-growing-in-holiness-job-17-9.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20177218-growing-in-holiness-job-17-9.mp3",
-          "summary": "In this episode of Pray the Word on Job 17:9, David Platt encourages us to hold fast to the Word so we can grow in holiness amidst hard days. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "294",
-          "date": "2026-12-05T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:24.725252+00:00",
+      "fetched": "2026-12-12T11:19:15.714840+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-16T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T11:00:24.851468+00:00",
+      "fetched": "2026-12-12T11:19:15.769624+00:00",
       "error": null
     }
   ]
