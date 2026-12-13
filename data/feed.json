@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T11:19:15.769709+00:00",
+  "generated": "2026-12-13T09:13:42.430826+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -64,7 +64,7 @@
           "date": "2026-12-06T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:09.021255+00:00",
+      "fetched": "2026-12-13T09:13:35.774673+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-23T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:12.919393+00:00",
+      "fetched": "2026-12-13T09:13:40.910697+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-01T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:13.105751+00:00",
+      "fetched": "2026-12-13T09:13:41.583594+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "3rd Sunday of Advent: She Was Ready",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/3rd-sunday-of-advent-she-was-ready",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/c4c570ab-8ce3-40f6-bb94-b4d400db0289/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "As we say “yes” to the Lord and answer His call, faith replaces fear.",
+          "duration": "119",
+          "date": "2026-12-13T05:00:00+00:00"
+        },
         {
           "title": "Trusting the One Who Calls",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/trusting-the-one-who-calls",
@@ -236,17 +244,9 @@
           "summary": "Jesus clearly modeled what it looks like to serve—and His ultimate act of service was giving His life for us.",
           "duration": "121",
           "date": "2026-12-07T05:00:00+00:00"
-        },
-        {
-          "title": "2nd Sunday of Advent: A Quiet Arrival",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/2nd-sunday-of-advent-a-quiet-arrival",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/df534dad-9153-4027-93c8-b4d400db0810/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "Advent is a beautiful reminder that God loved us enough to live among us. See omnystudio.com/listener for privacy information.",
-          "duration": "119",
-          "date": "2026-12-06T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:15.124385+00:00",
+      "fetched": "2026-12-13T09:13:41.688629+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "A Ransom for Many",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/13/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1213_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-13T08:00:00+00:00"
+        },
         {
           "title": "Perfect Justice",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/12/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-07T08:00:00+00:00"
-        },
-        {
-          "title": "Staying Awake",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/6/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1206_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-06T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:15.565214+00:00",
+      "fetched": "2026-12-13T09:13:42.300593+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Trusting God's Goodness (Job 37:11–13)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20200490-trusting-god-s-goodness-job-37-11-13.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20200490-trusting-god-s-goodness-job-37-11-13.mp3",
+          "summary": "In this episode of Pray the Word on Job 37:11–13, David Platt teaches us that God's purposes are ultimately good for those who walk with him. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
+          "duration": "477",
+          "date": "2026-12-13T08:00:00+00:00"
+        },
         {
           "title": "Using Wise Words (Job 35:16)",
           "link": "https://www.buzzsprout.com/112848/episodes/20200412-using-wise-words-job-35-16.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Job 23:10, David Platt explains how God uses suffering to achieve his redemptive purposes in our lives. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "431",
           "date": "2026-12-07T08:00:00+00:00"
-        },
-        {
-          "title": "Our Redeemer Lives (Job 19:23–27)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20180649-our-redeemer-lives-job-19-23-27.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20180649-our-redeemer-lives-job-19-23-27.mp3",
-          "summary": "In this episode of Pray the Word on Job 19:23–27, David Platt reminds us that our living Redeemer gives us eternal hope amid suffering. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "459",
-          "date": "2026-12-06T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:15.714840+00:00",
+      "fetched": "2026-12-13T09:13:42.373684+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-16T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-12T11:19:15.769624+00:00",
+      "fetched": "2026-12-13T09:13:42.430714+00:00",
       "error": null
     }
   ]
