@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:34:01.126568+00:00",
+  "generated": "2026-12-17T01:52:11.762149+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,22 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Spreading Great Joy in a Big God, Day by Day",
+          "link": "https://media.blubrry.com/3817474/audio.desiringgod.org/resources/18069/media/76f9c5ca-d936-49e6-8817-119287f5e2fc/20261216-en-spreading-great-joy-in-a-big-god-day-by-day.mp3?ts=1795476886&year=2026",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/resources/18069/media/76f9c5ca-d936-49e6-8817-119287f5e2fc/20261216-en-spreading-great-joy-in-a-big-god-day-by-day.mp3?ts=1795476886&year=2026",
+          "summary": "Discover how God is growing Desiring God and helping more people experience great joy in a big God through free, Bible-saturated resources like Solid Joys.",
+          "duration": "00:06:33",
+          "date": "2026-12-16T10:10:00+00:00"
+        },
+        {
+          "title": "God’s Most Successful Setback",
+          "link": "https://feed.desiringgod.org/link/18331/17310916/gods-most-successful-setback",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171216-en-god-s-most-successful-setback.mp3?ts=1783342720&year=2026",
+          "summary": "God delights to show his power through apparent defeat. He sometimes retreats in order to win strategic victories.",
+          "duration": "00:03:40",
+          "date": "2026-12-16T10:00:00+00:00"
+        },
         {
           "title": "Life and Death at Christmas",
           "link": "https://feed.desiringgod.org/link/18331/17310917/life-and-death-at-christmas--2",
@@ -46,25 +62,9 @@
           "summary": "In dying, Christ de-fanged the devil. How? By covering all our sin. This means that Satan has no legitimate grounds to accuse us before God.",
           "duration": "00:05:33",
           "date": "2026-12-11T10:00:00+00:00"
-        },
-        {
-          "title": "Gold, Frankincense, and Myrrh",
-          "link": "https://feed.desiringgod.org/link/18331/17310922/gold-frankincense-and-myrrh",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171210-en-gold-frankincense-and-myrrh.mp3?ts=1775566867&year=2026",
-          "summary": "Giving gifts to Christ is like fasting — going without something to show that Christ is more valuable than what you are going without.",
-          "duration": "00:03:45",
-          "date": "2026-12-10T10:00:00+00:00"
-        },
-        {
-          "title": "Two Kinds of Opposition to Jesus",
-          "link": "https://feed.desiringgod.org/link/18331/17310923/two-kinds-of-opposition-to-jesus",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171209-en-two-kinds-of-opposition-to-jesus.mp3?ts=1775566797&year=2026",
-          "summary": "Let this Christmas be the time when you ponder what it means — what it costs — to worship and follow Jesus, the Messiah.",
-          "duration": "00:03:14",
-          "date": "2026-12-09T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:33:56.212150+00:00",
+      "fetched": "2026-12-17T01:52:08.594566+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-11-26T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:00.386326+00:00",
+      "fetched": "2026-12-17T01:52:10.078274+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Peace in Church and Heart",
+          "link": "http://podcast.gospelinlife.com/e/peace-in-church-and-heart/",
+          "audio": "https://mcdn.podbean.com/mf/web/mfpr7yt5xrizvt6v/261216_PeaceInChurchAndHeart.mp3",
+          "summary": "It’s a physical fact that an airplane needs stabilizers to weather rough conditions. Human beings, too, need a source of strong stability to make it through our present time of rapid—and often turbulent—change. In order to face the world, we need something more effective than anything it can offer us. The apostle…",
+          "duration": "2691",
+          "date": "2026-12-16T11:00:00+00:00"
+        },
         {
           "title": "Pressing Forward",
           "link": "http://podcast.gospelinlife.com/e/pressing-forward/",
@@ -170,17 +178,9 @@
           "summary": "No matter who we are, we all face hardships in life. The question is: how do we get through them without breaking? In the Book of Philippians, the apostle Paul gives us an answer we might not expect. Whether things are going well or poorly for us, it’s the way we define life that determines whether we stand or fall.…",
           "duration": "2109",
           "date": "2026-12-04T11:00:00+00:00"
-        },
-        {
-          "title": "Generosity and Power",
-          "link": "http://podcast.gospelinlife.com/e/generosity-and-power-1796150071/",
-          "audio": "https://mcdn.podbean.com/mf/web/n5u5eg27m9sfudvh/261202_GenerosityAndPower.mp3",
-          "summary": "Zacchaeus is not simply a rich man; he is a tax collector — which, in that subjugated, conquered country, meant he had a lot of power. But the Bible is primarily not about money, power, and everything else; it’s primarily about Jesus. Once we see what the text tells us about Jesus, we come to understand the rest. In…",
-          "duration": "2182",
-          "date": "2026-12-02T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:00.557972+00:00",
+      "fetched": "2026-12-17T01:52:10.680382+00:00",
       "error": null
     },
     {
@@ -246,7 +246,7 @@
           "date": "2026-12-10T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:00.702019+00:00",
+      "fetched": "2026-12-17T01:52:10.895743+00:00",
       "error": null
     },
     {
@@ -312,7 +312,7 @@
           "date": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:00.937766+00:00",
+      "fetched": "2026-12-17T01:52:11.256002+00:00",
       "error": null
     },
     {
@@ -326,7 +326,7 @@
           "link": "https://www.buzzsprout.com/112848/episodes/20249040-dwelling-in-safety-psalm-4-8.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20249040-dwelling-in-safety-psalm-4-8.mp3",
           "summary": "In this episode of Pray the Word on Psalm 4:8, David Platt reminds us that we are safe in the arms of God, secure in the promises of our Lord. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus…",
-          "duration": "262",
+          "duration": "309",
           "date": "2026-12-16T08:00:00+00:00"
         },
         {
@@ -334,7 +334,7 @@
           "link": "https://www.buzzsprout.com/112848/episodes/20210014-the-gift-of-dependence-job-41-11.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20210014-the-gift-of-dependence-job-41-11.mp3",
           "summary": "In this episode of Pray the Word on Job 41:11, David Platt asks God to help us to realize that we are dependent upon him for everything. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "429",
+          "duration": "427",
           "date": "2026-12-15T08:00:00+00:00"
         },
         {
@@ -378,7 +378,7 @@
           "date": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:01.098608+00:00",
+      "fetched": "2026-12-17T01:52:11.579219+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-11-23T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-16T09:34:01.126492+00:00",
+      "fetched": "2026-12-17T01:52:11.762072+00:00",
       "error": null
     }
   ]
