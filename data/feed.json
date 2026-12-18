@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T01:52:11.762149+00:00",
+  "generated": "2026-12-18T00:53:35.322893+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "The Greatest Salvation Imaginable",
+          "link": "https://feed.desiringgod.org/link/18331/17310915/the-greatest-salvation-imaginable",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171217-en-the-greatest-salvation-imaginable.mp3?ts=1775567543&year=2026",
+          "summary": "God put our sins on his Son and judged them there, so that he could put them out of his mind, and deal with us mercifully and remain just.",
+          "duration": "00:04:00",
+          "date": "2026-12-17T10:00:00+00:00"
+        },
         {
           "title": "Spreading Great Joy in a Big God, Day by Day",
           "link": "https://media.blubrry.com/3817474/audio.desiringgod.org/resources/18069/media/76f9c5ca-d936-49e6-8817-119287f5e2fc/20261216-en-spreading-great-joy-in-a-big-god-day-by-day.mp3?ts=1795476886&year=2026",
@@ -54,17 +62,9 @@
           "summary": "Jesus came to orient all our attention on himself, ministering for us first on Calvary as our final Sacrifice and then in heaven as our final Priest.",
           "duration": "00:02:19",
           "date": "2026-12-12T10:00:00+00:00"
-        },
-        {
-          "title": "Why Jesus Came",
-          "link": "https://feed.desiringgod.org/link/18331/17310921/why-jesus-came",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171211-en-why-jesus-came.mp3?ts=1775566941&year=2026",
-          "summary": "In dying, Christ de-fanged the devil. How? By covering all our sin. This means that Satan has no legitimate grounds to accuse us before God.",
-          "duration": "00:05:33",
-          "date": "2026-12-11T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:08.594566+00:00",
+      "fetched": "2026-12-18T00:53:28.497916+00:00",
       "error": null
     },
     {
@@ -73,6 +73,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "listen",
       "items": [
+        {
+          "title": "Do I Have a Guardian Angel?",
+          "link": "https://feed.desiringgod.org/link/10715/17571649/do-i-have-a-guardian-angel",
+          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/18003/media/bf5e308c-54c2-40c6-a867-fa35103ce9c7/20261217-en-do-i-have-a-guardian-angel.mp3?ts=1795877948",
+          "summary": "Why did God create angels? Pastor John examines four passages showing the role of angels in relation to God and his people.",
+          "duration": "00:14:49",
+          "date": "2026-12-17T11:00:00+00:00"
+        },
         {
           "title": "Our Enemies, Our Vengeance, and God’s Mercy",
           "link": "https://feed.desiringgod.org/link/10715/17569750/our-enemies-our-vengeance-and-gods-mercy",
@@ -112,17 +120,9 @@
           "summary": "Can a faithful church struggle so much that it closes? Pastor John offers advice to the pastor of a shrinking church.",
           "duration": "00:11:22",
           "date": "2026-11-30T11:00:00+00:00"
-        },
-        {
-          "title": "The Feasting God Hates",
-          "link": "https://feed.desiringgod.org/link/10715/17541362/the-feasting-god-hates",
-          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/17960/media/f157675e-37f2-444a-8518-3e5032ced542/20261126-en-the-feasting-god-hates.mp3?ts=1793885702",
-          "summary": "Godly feasting has much more to do with the heart than with the meal. Pastor John illustrates how the Bible sets the course for faithful feasts.",
-          "duration": "00:12:27",
-          "date": "2026-11-26T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:10.078274+00:00",
+      "fetched": "2026-12-18T00:53:33.947227+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-04T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:10.680382+00:00",
+      "fetched": "2026-12-18T00:53:34.342415+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "In Moments of Temptation",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/in-moments-of-temptation",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/9a8338d7-6627-49a2-9265-b4d400db38cd/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "Jesus not only overcame temptation Himself, He showed us how we can overcome it with His Word.",
+          "duration": "119",
+          "date": "2026-12-17T05:00:00+00:00"
+        },
         {
           "title": "Walking in the Light",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/walking-in-the-light",
@@ -236,17 +244,9 @@
           "summary": "Security isn’t found in wealth—it’s found in generosity and open-handed trust in Him.",
           "duration": "132",
           "date": "2026-12-11T05:00:00+00:00"
-        },
-        {
-          "title": "The Real Gain",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-real-gain",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/143d0e5f-48de-4fc5-9456-b4d400dafc90/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "The things of this world will never satisfy. Our gain is found in a life with Him and the peace He freely offers.",
-          "duration": "153",
-          "date": "2026-12-10T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:10.895743+00:00",
+      "fetched": "2026-12-18T00:53:34.566373+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Necessary Trials",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/17/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1217_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-17T08:00:00+00:00"
+        },
         {
           "title": "Mercy There Was Great",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/16/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-11T08:00:00+00:00"
-        },
-        {
-          "title": "Don’t Tire of What’s Good",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/10/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1210_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:11.256002+00:00",
+      "fetched": "2026-12-18T00:53:35.053069+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Crowned with Glory and Honor (Psalm 8:5)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20253898-crowned-with-glory-and-honor-psalm-8-5.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20253898-crowned-with-glory-and-honor-psalm-8-5.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 8:5, David Platt teaches us how God sees us according to his mercy and grace. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together.…",
+          "duration": "402",
+          "date": "2026-12-17T08:00:00+00:00"
+        },
         {
           "title": "Dwelling in Safety (Psalm 4:8)",
           "link": "https://www.buzzsprout.com/112848/episodes/20249040-dwelling-in-safety-psalm-4-8.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Job 33:29–30, David Platt explains how God, in his mercy, restores us from sin to himself. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
           "duration": "420",
           "date": "2026-12-11T08:00:00+00:00"
-        },
-        {
-          "title": "Strength in the Struggle (Job 30:20)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20185284-strength-in-the-struggle-job-30-20.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20185284-strength-in-the-struggle-job-30-20.mp3",
-          "summary": "In this episode of Pray the Word on Job 30:20, David Platt reminds us that God is always working for our good according to his wisdom. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "422",
-          "date": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:11.579219+00:00",
+      "fetched": "2026-12-18T00:53:35.242818+00:00",
       "error": null
     },
     {
@@ -387,6 +387,14 @@
       "speaker": "Costi Hinn",
       "kind": "listen",
       "items": [
+        {
+          "title": "Get to Work: The Burden Behind the Book | Costi Hinn + Jonny Ardavanis",
+          "link": "https://www.buzzsprout.com/1447756/episodes/20290647-get-to-work-the-burden-behind-the-book-costi-hinn-jonny-ardavanis.mp3",
+          "audio": "https://www.buzzsprout.com/1447756/episodes/20290647-get-to-work-the-burden-behind-the-book-costi-hinn-jonny-ardavanis.mp3",
+          "summary": "Work is not a burden we have to endure but a privilege God has given us. In this video, Costi Hinn and Jonny Ardavanis discuss what it means to reflect the character of our working God, approach everyday responsibilities with purpose, and see even the most mundane tasks as opportunities to glorify Him. Order Jonny…",
+          "duration": "2091",
+          "date": "2026-12-17T18:00:00+00:00"
+        },
         {
           "title": "THE STUDY: How To Have Peace This Christmas",
           "link": "https://www.buzzsprout.com/1447756/episodes/20260440-the-study-how-to-have-peace-this-christmas.mp3",
@@ -418,17 +426,9 @@
           "summary": "We were dead in our trespasses and sins, deserving of judgment. But God, being rich in mercy, made us alive together with Christ. In this episode, Costi Hinn unpacks the mercy and grace of God and what these attributes reveal about His character.",
           "duration": "1053",
           "date": "2026-11-30T10:00:00+00:00"
-        },
-        {
-          "title": "God Doesn’t Need You",
-          "link": "https://www.buzzsprout.com/1447756/episodes/20165960-god-doesn-t-need-you.mp3",
-          "audio": "https://www.buzzsprout.com/1447756/episodes/20165960-god-doesn-t-need-you.mp3",
-          "summary": "Even on our strongest days, we depend on God for everything, yet He depends on nothing outside of Himself. In this episode, Costi Hinn explores three truths about God's self-sufficiency and how understanding this attribute should lead us to greater humility, gratitude, and trust in His gracious care.",
-          "duration": "1269",
-          "date": "2026-11-23T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-17T01:52:11.762072+00:00",
+      "fetched": "2026-12-18T00:53:35.322774+00:00",
       "error": null
     }
   ]
