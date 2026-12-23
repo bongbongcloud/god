@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T02:47:53.599756+00:00",
+  "generated": "2026-12-23T01:33:08.792392+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "That You May Believe",
+          "link": "https://feed.desiringgod.org/link/18331/17310910/that-you-may-believe",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171222-en-that-you-may-believe.mp3?ts=1783343704&year=2026",
+          "summary": "The whole Bible is written that you might be awakened to the wonder that Jesus Christ is the Son of God who came into the world.",
+          "duration": "00:04:08",
+          "date": "2026-12-22T10:00:00+00:00"
+        },
         {
           "title": "The Birth of the Ancient of Days",
           "link": "https://feed.desiringgod.org/link/18331/17310911/the-birth-of-the-ancient-of-days",
@@ -54,17 +62,9 @@
           "summary": "Discover how God is growing Desiring God and helping more people experience great joy in a big God through free, Bible-saturated resources like Solid Joys.",
           "duration": "00:06:33",
           "date": "2026-12-16T10:10:00+00:00"
-        },
-        {
-          "title": "God’s Most Successful Setback",
-          "link": "https://feed.desiringgod.org/link/18331/17310916/gods-most-successful-setback",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171216-en-god-s-most-successful-setback.mp3?ts=1783342720&year=2026",
-          "summary": "God delights to show his power through apparent defeat. He sometimes retreats in order to win strategic victories.",
-          "duration": "00:03:40",
-          "date": "2026-12-16T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:46.449081+00:00",
+      "fetched": "2026-12-23T01:32:59.830250+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-07T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:52.416221+00:00",
+      "fetched": "2026-12-23T01:33:07.429556+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-09T14:49:53+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:53.031353+00:00",
+      "fetched": "2026-12-23T01:33:08.042621+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "In Word and Deed",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/in-word-and-deed",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/1978b831-391e-46ad-9cea-b4d400db1ab8/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "As the Spirit works in us, our words and lives become a testament—not only to who we are, but to Whose we are.",
+          "duration": "126",
+          "date": "2026-12-22T05:00:00+00:00"
+        },
         {
           "title": "Many Gifts, One Goal",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/many-gifts-one-goal",
@@ -236,17 +244,9 @@
           "summary": "Darkness has no hold over us when walk in His glorious Light.",
           "duration": "216",
           "date": "2026-12-16T05:00:00+00:00"
-        },
-        {
-          "title": "Receiving Answers to Our Prayers",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/receiving-answers-to-our-prayers",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/d7387479-dd99-4a64-a4d4-b4fa00ebed7a/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "God is ready to move and work in ways you can’t imagine. Come to Him confident in His goodness.",
-          "duration": "123",
-          "date": "2026-12-15T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:53.082951+00:00",
+      "fetched": "2026-12-23T01:33:08.170154+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "A Warning Against Idleness",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/22/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1222_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-22T08:00:00+00:00"
+        },
         {
           "title": "Submission and Humility",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/21/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-16T08:00:00+00:00"
-        },
-        {
-          "title": "Why the Righteous Suffer",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/15/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1215_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-15T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:53.517792+00:00",
+      "fetched": "2026-12-23T01:33:08.520428+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Joy Comes in the Morning (Psalm 30:5)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20309764-joy-comes-in-the-morning-psalm-30-5.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20309764-joy-comes-in-the-morning-psalm-30-5.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 30:5, David Platt points us to God's promise of sustaining us through dark nights. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
+          "duration": "457",
+          "date": "2026-12-22T08:00:00+00:00"
+        },
         {
           "title": "Path of Righteousness (Psalm 25:4–5)",
           "link": "https://www.buzzsprout.com/112848/episodes/20305621-path-of-righteousness-psalm-25-4-5.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 4:8, David Platt reminds us that we are safe in the arms of God, secure in the promises of our Lord. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus…",
           "duration": "340",
           "date": "2026-12-16T08:00:00+00:00"
-        },
-        {
-          "title": "The Gift of Dependence (Job 41:11)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20210014-the-gift-of-dependence-job-41-11.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20210014-the-gift-of-dependence-job-41-11.mp3",
-          "summary": "In this episode of Pray the Word on Job 41:11, David Platt asks God to help us to realize that we are dependent upon him for everything. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "457",
-          "date": "2026-12-15T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:53.571457+00:00",
+      "fetched": "2026-12-23T01:33:08.711741+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-07T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-22T02:47:53.599667+00:00",
+      "fetched": "2026-12-23T01:33:08.792311+00:00",
       "error": null
     }
   ]
