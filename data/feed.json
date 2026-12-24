@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:33:08.792392+00:00",
+  "generated": "2026-12-24T01:39:51.182816+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "God’s Indescribable Gift",
+          "link": "https://feed.desiringgod.org/link/18331/17310909/gods-indescribable-gift",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171223-en-god-s-indescribable-gift.mp3?ts=1783345358&year=2026",
+          "summary": "Look to Jesus this Christmas. Receive the reconciliation that he purchased. Don’t put the gift on the shelf unopened.",
+          "duration": "00:03:49",
+          "date": "2026-12-23T10:00:00+00:00"
+        },
         {
           "title": "That You May Believe",
           "link": "https://feed.desiringgod.org/link/18331/17310910/that-you-may-believe",
@@ -54,17 +62,9 @@
           "summary": "God put our sins on his Son and judged them there, so that he could put them out of his mind, and deal with us mercifully and remain just.",
           "duration": "00:04:00",
           "date": "2026-12-17T10:00:00+00:00"
-        },
-        {
-          "title": "Spreading Great Joy in a Big God, Day by Day",
-          "link": "https://media.blubrry.com/3817474/audio.desiringgod.org/resources/18069/media/76f9c5ca-d936-49e6-8817-119287f5e2fc/20261216-en-spreading-great-joy-in-a-big-god-day-by-day.mp3?ts=1795476886&year=2026",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/resources/18069/media/76f9c5ca-d936-49e6-8817-119287f5e2fc/20261216-en-spreading-great-joy-in-a-big-god-day-by-day.mp3?ts=1795476886&year=2026",
-          "summary": "Discover how God is growing Desiring God and helping more people experience great joy in a big God through free, Bible-saturated resources like Solid Joys.",
-          "duration": "00:06:33",
-          "date": "2026-12-16T10:10:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:32:59.830250+00:00",
+      "fetched": "2026-12-24T01:39:48.187699+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-07T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:07.429556+00:00",
+      "fetched": "2026-12-24T01:39:49.676674+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "The Magi and Jesus",
+          "link": "http://podcast.gospelinlife.com/e/the-magi-and-jesus/",
+          "audio": "https://mcdn.podbean.com/mf/web/i5kq2y2bbus848e7/261223_TheMagiAndJesus.mp3",
+          "summary": "If you’re a magi—which in Greek meant astrologer—and you knew the widespread rumor of a king coming out of Judea, and you saw the star-like event that we know appeared on May 29, then it’s perfectly historically plausible that you’d go to Jerusalem asking about this great king. But why does Matthew tell us about it?…",
+          "duration": "2114",
+          "date": "2026-12-23T11:00:00+00:00"
+        },
         {
           "title": "The Fathers of Jesus",
           "link": "http://podcast.gospelinlife.com/e/the-fathers-of-jesus/",
@@ -170,17 +178,9 @@
           "summary": "Today, we live in what could be called a “résumé society”—one where we get into college, enter our career field, and gain influence by focusing on our worthwhile accomplishments. But this approach often leads to us weighing our worth as human beings with the same things. Whether it’s our money, education, popularity,…",
           "duration": "2075",
           "date": "2026-12-11T11:00:00+00:00"
-        },
-        {
-          "title": "Imitating the Incarnation",
-          "link": "http://podcast.gospelinlife.com/e/imitating-the-incarnation-1796827793/",
-          "audio": "https://mcdn.podbean.com/mf/web/x8wsg6y6jrmcewu4/261209_ImitatingTheIncarnation.mp3",
-          "summary": "The Book of Philippians gives us one of the fullest pictures of who Jesus is and what he did: God himself, born into a human body to serve us even to the point of death on the cross. More than that, it shows us why he did it. But God is not content for us to simply hear about his innermost motives and thoughts. He…",
-          "duration": "2512",
-          "date": "2026-12-09T14:49:53+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:08.042621+00:00",
+      "fetched": "2026-12-24T01:39:50.296827+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Jesus: What a Name!",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/jesus-what-a-name",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/4c64906b-b32f-43c1-a65d-b4d400dab02e/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "There is power, hope, and freedom in the very name of Jesus.",
+          "duration": "157",
+          "date": "2026-12-23T05:00:00+00:00"
+        },
         {
           "title": "In Word and Deed",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/in-word-and-deed",
@@ -236,17 +244,9 @@
           "summary": "Jesus not only overcame temptation Himself, He showed us how we can overcome it with His Word.",
           "duration": "119",
           "date": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "title": "Walking in the Light",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/walking-in-the-light",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/b358e826-42dc-44e8-9760-b4d400dae45b/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "Darkness has no hold over us when walk in His glorious Light.",
-          "duration": "216",
-          "date": "2026-12-16T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:08.170154+00:00",
+      "fetched": "2026-12-24T01:39:50.502435+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Lord, You Know",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/23/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1223_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-23T08:00:00+00:00"
+        },
         {
           "title": "A Warning Against Idleness",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/22/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-17T08:00:00+00:00"
-        },
-        {
-          "title": "Mercy There Was Great",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/16/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1216_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-16T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:08.520428+00:00",
+      "fetched": "2026-12-24T01:39:50.849429+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Exalting His Name Together (Psalm 34:3)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20317075-exalting-his-name-together-psalm-34-3.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20317075-exalting-his-name-together-psalm-34-3.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 34:3, David Platt encourages us to cultivate God-centered relationships with others. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
+          "duration": "451",
+          "date": "2026-12-23T08:00:00+00:00"
+        },
         {
           "title": "Joy Comes in the Morning (Psalm 30:5)",
           "link": "https://www.buzzsprout.com/112848/episodes/20309764-joy-comes-in-the-morning-psalm-30-5.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 8:5, David Platt teaches us how God sees us according to his mercy and grace. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together.…",
           "duration": "432",
           "date": "2026-12-17T08:00:00+00:00"
-        },
-        {
-          "title": "Dwelling in Safety (Psalm 4:8)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20249040-dwelling-in-safety-psalm-4-8.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20249040-dwelling-in-safety-psalm-4-8.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 4:8, David Platt reminds us that we are safe in the arms of God, secure in the promises of our Lord. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus…",
-          "duration": "340",
-          "date": "2026-12-16T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:08.711741+00:00",
+      "fetched": "2026-12-24T01:39:51.074096+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-07T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T01:33:08.792311+00:00",
+      "fetched": "2026-12-24T01:39:51.182735+00:00",
       "error": null
     }
   ]
