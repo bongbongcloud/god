@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T01:28:16.112445+00:00",
+  "generated": "2026-12-27T00:58:37.009055+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "How to Contemplate Calamity",
+          "link": "https://feed.desiringgod.org/link/18331/17310906/how-to-contemplate-calamity",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171226-en-how-to-contemplate-calamity.mp3?ts=1775569569&year=2026",
+          "summary": "Christ’s death was judgment on him because he bore our sins (not his own), and it was mercy toward us who trust him.",
+          "duration": "00:08:16",
+          "date": "2026-12-26T10:00:00+00:00"
+        },
         {
           "title": "Three Christmas Presents",
           "link": "https://feed.desiringgod.org/link/18331/17310907/three-christmas-presents",
@@ -54,17 +62,9 @@
           "summary": "If you want to give a gift to God this Christmas, walk off the assembly line of sin and don’t go back. Take up your place, instead, in the picket line of love.",
           "duration": "00:03:19",
           "date": "2026-12-20T10:00:00+00:00"
-        },
-        {
-          "title": "Christmas Is for Freedom",
-          "link": "https://feed.desiringgod.org/link/18331/17310913/christmas-is-for-freedom",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171219-en-christmas-is-for-freedom.mp3?ts=1783350726&year=2026",
-          "summary": "Forgiven, we are indestructible. Satan’s plan was to condemn God’s followers in God’s own courtroom. But now, in Christ, there is no condemnation.",
-          "duration": "00:04:45",
-          "date": "2026-12-19T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:09.402792+00:00",
+      "fetched": "2026-12-27T00:58:34.022891+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-10T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:14.723919+00:00",
+      "fetched": "2026-12-27T00:58:35.560335+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-14T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:15.328178+00:00",
+      "fetched": "2026-12-27T00:58:36.112780+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Our High Priest",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/our-high-priest",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/e5c68ecd-d737-4a51-b406-b4d400dab50f/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "The Lord’s grace didn’t stop at the cross. Jesus is seated on the throne of victory, interceding for us every day.",
+          "duration": "137",
+          "date": "2026-12-26T05:00:00+00:00"
+        },
         {
           "title": "Christmas Day: The Word Made Flesh",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/christmas-day-the-word-made-flesh",
@@ -236,17 +244,9 @@
           "summary": "Advent reminds us that no matter how the world perceives us, God sees us as worthy of His love.",
           "duration": "137",
           "date": "2026-12-20T05:00:00+00:00"
-        },
-        {
-          "title": "Ministry Friendships",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/ministry-friendships",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/80a49123-44bb-45da-ad64-b4d400dac7f3/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "Godly friendship isn’t just a gift—it’s a path that draws us closer to each other and closer to Christ.",
-          "duration": "129",
-          "date": "2026-12-19T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:15.413622+00:00",
+      "fetched": "2026-12-27T00:58:36.309047+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Christmas According to Christ",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/26/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1226_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-26T08:00:00+00:00"
+        },
         {
           "title": "Come, Adore on Bended Knee",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/25/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-20T08:00:00+00:00"
-        },
-        {
-          "title": "Future Glory",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/19/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1219_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-19T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:16.000222+00:00",
+      "fetched": "2026-12-27T00:58:36.603277+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Our Righteous King (Psalm 45:6)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20319086-our-righteous-king-psalm-45-6.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20319086-our-righteous-king-psalm-45-6.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 45:6, David Platt reminds us that Jesus is the perfectly righteous King we need. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
+          "duration": "429",
+          "date": "2026-12-26T08:00:00+00:00"
+        },
         {
           "title": "Finding Hope in God (Psalm 42:5)",
           "link": "https://www.buzzsprout.com/112848/episodes/20318609-finding-hope-in-god-psalm-42-5.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 25:4–5, David Platt reminds us that we need God to teach us the paths that we should walk in. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "377",
           "date": "2026-12-20T08:00:00+00:00"
-        },
-        {
-          "title": "Words of Life (Psalm 19:7–11)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20278991-words-of-life-psalm-19-7-11.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20278991-words-of-life-psalm-19-7-11.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 19:7–11, David Platt explains the eternal value of the Word of God and its impact on our lives. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "343",
-          "date": "2026-12-19T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:16.086460+00:00",
+      "fetched": "2026-12-27T00:58:36.851937+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-10T14:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-26T01:28:16.112387+00:00",
+      "fetched": "2026-12-27T00:58:37.008969+00:00",
       "error": null
     }
   ]
