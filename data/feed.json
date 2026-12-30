@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:52:32.313802+00:00",
+  "generated": "2026-12-30T02:03:02.188781+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "A Horrible Destiny",
+          "link": "https://feed.desiringgod.org/link/18331/17310903/a-horrible-destiny",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171229-en-a-horrible-destiny.mp3?ts=1775570045&year=2026",
+          "summary": "Flee from the wrath of God, tremble with joy that you are saved, and rescue others along the way.",
+          "duration": "00:04:53",
+          "date": "2026-12-29T10:00:00+00:00"
+        },
         {
           "title": "Glory Is the Goal",
           "link": "https://feed.desiringgod.org/link/18331/17310904/glory-is-the-goal",
@@ -54,17 +62,9 @@
           "summary": "Look to Jesus this Christmas. Receive the reconciliation that he purchased. Don’t put the gift on the shelf unopened.",
           "duration": "00:03:49",
           "date": "2026-12-23T10:00:00+00:00"
-        },
-        {
-          "title": "That You May Believe",
-          "link": "https://feed.desiringgod.org/link/18331/17310910/that-you-may-believe",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171222-en-that-you-may-believe.mp3?ts=1783343704&year=2026",
-          "summary": "The whole Bible is written that you might be awakened to the wonder that Jesus Christ is the Son of God who came into the world.",
-          "duration": "00:04:08",
-          "date": "2026-12-22T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:25.014169+00:00",
+      "fetched": "2026-12-30T02:02:56.140432+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-14T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:31.352887+00:00",
+      "fetched": "2026-12-30T02:03:00.590631+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-16T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:31.456779+00:00",
+      "fetched": "2026-12-30T02:03:00.993539+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "The Convenient Season",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-convenient-season",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/7c762ae2-574e-40bd-b1e1-b4db012db6b2/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "Tomorrow isn’t guaranteed. God wants you to choose Him today, in this present moment.",
+          "duration": "149",
+          "date": "2026-12-29T05:00:00+00:00"
+        },
         {
           "title": "The Quiet Element of Prayer",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-quiet-element-of-prayer",
@@ -236,17 +244,9 @@
           "summary": "There is power, hope, and freedom in the very name of Jesus.",
           "duration": "157",
           "date": "2026-12-23T05:00:00+00:00"
-        },
-        {
-          "title": "In Word and Deed",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/in-word-and-deed",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/1978b831-391e-46ad-9cea-b4d400db1ab8/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "As the Spirit works in us, our words and lives become a testament—not only to who we are, but to Whose we are.",
-          "duration": "126",
-          "date": "2026-12-22T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:31.730128+00:00",
+      "fetched": "2026-12-30T02:03:01.368490+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "Seasons of Waiting",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/29/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1229_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-29T08:00:00+00:00"
+        },
         {
           "title": "The Antidote to Pride",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/28/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-23T08:00:00+00:00"
-        },
-        {
-          "title": "A Warning Against Idleness",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/22/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1222_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-22T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:32.139744+00:00",
+      "fetched": "2026-12-30T02:03:01.804240+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Freedom from Fear (Psalm 56:3–4)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20325768-freedom-from-fear-psalm-56-3-4.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20325768-freedom-from-fear-psalm-56-3-4.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 56:3–4, David Platt asks God to help us to live in freedom from fear. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together. Learn…",
+          "duration": "447",
+          "date": "2026-12-29T08:00:00+00:00"
+        },
         {
           "title": "A Clean Heart (Psalm 51:10)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325733-a-clean-heart-psalm-51-10.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 35:26–27, David Platt prays for those who delight in our righteousness and help us live faithfully. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "323",
           "date": "2026-12-23T08:00:00+00:00"
-        },
-        {
-          "title": "Exalting His Name Together (Psalm 34:3)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20317075-exalting-his-name-together-psalm-34-3.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20317075-exalting-his-name-together-psalm-34-3.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 34:3, David Platt encourages us to cultivate God-centered relationships with others. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
-          "duration": "412",
-          "date": "2026-12-22T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:32.290591+00:00",
+      "fetched": "2026-12-30T02:03:02.068738+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-14T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-29T03:52:32.313737+00:00",
+      "fetched": "2026-12-30T02:03:02.188724+00:00",
       "error": null
     }
   ]
