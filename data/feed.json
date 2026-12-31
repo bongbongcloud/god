@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T02:03:02.188781+00:00",
+  "generated": "2026-12-31T01:49:16.988913+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Outfitted and Empowered",
+          "link": "https://feed.desiringgod.org/link/18331/17310902/outfitted-and-empowered",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171230-en-outfitted-and-empowered.mp3?ts=1775570091&year=2026",
+          "summary": "When God works in our hearts by the blood of Christ, we feel and think and act in ways more pleasing to him.",
+          "duration": "00:03:46",
+          "date": "2026-12-30T10:00:00+00:00"
+        },
         {
           "title": "A Horrible Destiny",
           "link": "https://feed.desiringgod.org/link/18331/17310903/a-horrible-destiny",
@@ -54,17 +62,9 @@
           "summary": "Jesus appeared in the world for two reasons: to help us stop sinning, and to satisfy God’s anger when we do sin.",
           "duration": "00:04:13",
           "date": "2026-12-24T10:00:00+00:00"
-        },
-        {
-          "title": "God’s Indescribable Gift",
-          "link": "https://feed.desiringgod.org/link/18331/17310909/gods-indescribable-gift",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171223-en-god-s-indescribable-gift.mp3?ts=1783345358&year=2026",
-          "summary": "Look to Jesus this Christmas. Receive the reconciliation that he purchased. Don’t put the gift on the shelf unopened.",
-          "duration": "00:03:49",
-          "date": "2026-12-23T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:02:56.140432+00:00",
+      "fetched": "2026-12-31T01:49:11.515424+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-14T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:00.590631+00:00",
+      "fetched": "2026-12-31T01:49:15.539803+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Safe in the Plan",
+          "link": "http://podcast.gospelinlife.com/e/safe-in-the-plan-1798136593/",
+          "audio": "https://mcdn.podbean.com/mf/web/wve7suicygpxqk7x/261230_SafeInThePlan.mp3",
+          "summary": "No matter how long a sentence is, if you find the subject and the predicate, you can figure out the point of the sentence. In the original Greek, there are 202 words in this one sentence that spans from verse 3 to 14 of Ephesians 1. The subject of this great sentence is God and everything God is doing. And the…",
+          "duration": "2564",
+          "date": "2026-12-30T11:00:00+00:00"
+        },
         {
           "title": "Bathed in Blessing",
           "link": "http://podcast.gospelinlife.com/e/bathed-in-blessing-1798136344/",
@@ -170,17 +178,9 @@
           "summary": "Genealogies are boring to us. As modern readers, our eyes start to glaze over and we ask, “When will we get to some action?” But not only was the genealogy of Jesus incredibly interesting to ancient people, but it will be to us too, if we think about its multiple meanings. We don’t understand the significance of it,…",
           "duration": "2353",
           "date": "2026-12-18T14:43:43+00:00"
-        },
-        {
-          "title": "Peace in Church and Heart",
-          "link": "http://podcast.gospelinlife.com/e/peace-in-church-and-heart/",
-          "audio": "https://mcdn.podbean.com/mf/web/mfpr7yt5xrizvt6v/261216_PeaceInChurchAndHeart.mp3",
-          "summary": "It’s a physical fact that an airplane needs stabilizers to weather rough conditions. Human beings, too, need a source of strong stability to make it through our present time of rapid—and often turbulent—change. In order to face the world, we need something more effective than anything it can offer us. The apostle…",
-          "duration": "2691",
-          "date": "2026-12-16T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:00.993539+00:00",
+      "fetched": "2026-12-31T01:49:15.887146+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "A Passion to Know Christ",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/a-passion-to-know-christ",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/91a8af82-a762-474b-8c97-b4d400da9c1b/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "When we have Christ, nothing compares to the surpassing worth of knowing Him.",
+          "duration": "194",
+          "date": "2026-12-30T05:00:00+00:00"
+        },
         {
           "title": "The Convenient Season",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/the-convenient-season",
@@ -236,17 +244,9 @@
           "summary": "The name Immanuel reminds us that God is near. Take some time to rest in that wonder.",
           "duration": "178",
           "date": "2026-12-24T05:00:00+00:00"
-        },
-        {
-          "title": "Jesus: What a Name!",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/jesus-what-a-name",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/4c64906b-b32f-43c1-a65d-b4d400dab02e/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "There is power, hope, and freedom in the very name of Jesus.",
-          "duration": "157",
-          "date": "2026-12-23T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:01.368490+00:00",
+      "fetched": "2026-12-31T01:49:16.193859+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "All Things Made New",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/30/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1230_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-30T08:00:00+00:00"
+        },
         {
           "title": "Seasons of Waiting",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/29/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-24T08:00:00+00:00"
-        },
-        {
-          "title": "Lord, You Know",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/23/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1223_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-23T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:01.804240+00:00",
+      "fetched": "2026-12-31T01:49:16.659711+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Seeking God (Psalm 63:1–8)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20325827-seeking-god-psalm-63-1-8.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20325827-seeking-god-psalm-63-1-8.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 63:1–8, David Platt encourages us to seek God and his Kingdom above anything else. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
+          "duration": "360",
+          "date": "2026-12-30T08:00:00+00:00"
+        },
         {
           "title": "Freedom from Fear (Psalm 56:3–4)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325768-freedom-from-fear-psalm-56-3-4.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 37:4, David Platt asks God to transform our hearts so our desires would align with his sovereign will. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus…",
           "duration": "310",
           "date": "2026-12-24T08:00:00+00:00"
-        },
-        {
-          "title": "Joy in Righteousness (Psalm 35:26–27)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20324363-joy-in-righteousness-psalm-35-26-27.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20324363-joy-in-righteousness-psalm-35-26-27.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 35:26–27, David Platt prays for those who delight in our righteousness and help us live faithfully. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "323",
-          "date": "2026-12-23T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:02.068738+00:00",
+      "fetched": "2026-12-31T01:49:16.884614+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-14T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T02:03:02.188724+00:00",
+      "fetched": "2026-12-31T01:49:16.988831+00:00",
       "error": null
     }
   ]
