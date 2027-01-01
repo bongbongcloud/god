@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:49:16.988913+00:00",
+  "generated": "2027-01-01T01:58:41.936466+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Death Rehearsal",
+          "link": "https://feed.desiringgod.org/link/18331/17310901/death-rehearsal",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171231-en-death-rehearsal.mp3?ts=1775570156&year=2026",
+          "summary": "The lifetime of this year passes before our eyes, and we face the inevitable question: Did we live it well?",
+          "duration": "00:05:18",
+          "date": "2026-12-31T10:00:00+00:00"
+        },
         {
           "title": "Outfitted and Empowered",
           "link": "https://feed.desiringgod.org/link/18331/17310902/outfitted-and-empowered",
@@ -54,17 +62,9 @@
           "summary": "Jesus offers you a clear purpose for living, hope that your failures will be forgiven, and help in your fight against sin.",
           "duration": "00:07:54",
           "date": "2026-12-25T10:00:00+00:00"
-        },
-        {
-          "title": "Two Purposes for Christmas",
-          "link": "https://feed.desiringgod.org/link/18331/17310908/two-purposes-for-christmas",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171224-en-two-purposes-for-christmas.mp3?ts=1783348757&year=2026",
-          "summary": "Jesus appeared in the world for two reasons: to help us stop sinning, and to satisfy God’s anger when we do sin.",
-          "duration": "00:04:13",
-          "date": "2026-12-24T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:11.515424+00:00",
+      "fetched": "2027-01-01T01:58:39.801808+00:00",
       "error": null
     },
     {
@@ -73,6 +73,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "listen",
       "items": [
+        {
+          "title": "Hike the Bible Like a Rock Collector",
+          "link": "https://feed.desiringgod.org/link/10715/17579264/hike-the-bible-like-a-rock-collector",
+          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/18086/media/758013a5-ccf0-4a9c-92cb-b5191f4c91f2/20261231-en-hike-the-bible-like-a-rock-collector.mp3?ts=1797014587",
+          "summary": "How can we find nourishment when we’re working through a big Bible reading plan? By watching for small, amazing statements, like beautiful rocks, and keeping them close every hour.",
+          "duration": "00:14:59",
+          "date": "2026-12-31T11:00:00+00:00"
+        },
         {
           "title": "How to Find the Best Bible Translation",
           "link": "https://feed.desiringgod.org/link/10715/17577700/how-to-find-the-best-bible-translation",
@@ -112,17 +120,9 @@
           "summary": "Why did God create angels? Pastor John examines four passages showing the role of angels in relation to God and his people.",
           "duration": "00:14:49",
           "date": "2026-12-17T11:00:00+00:00"
-        },
-        {
-          "title": "Our Enemies, Our Vengeance, and God’s Mercy",
-          "link": "https://feed.desiringgod.org/link/10715/17569750/our-enemies-our-vengeance-and-gods-mercy",
-          "audio": "https://media.blubrry.com/3817469/audio.desiringgod.org/resources/18002/media/9bec7a71-2106-4e26-9f2e-b69254c213b1/20261214-en-our-enemies-our-vengeance-and-god-s-mercy.mp3?ts=1795447409",
-          "summary": "Across the world, Christians endure unspeakable evils. Pastor John counsels suffering believers to pray for both justice and the repentance of evildoers.",
-          "duration": "00:13:04",
-          "date": "2026-12-14T11:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:15.539803+00:00",
+      "fetched": "2027-01-01T01:58:40.880696+00:00",
       "error": null
     },
     {
@@ -180,7 +180,7 @@
           "date": "2026-12-18T14:43:43+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:15.887146+00:00",
+      "fetched": "2027-01-01T01:58:41.049470+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Forgetting What Lies Behind",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/forgetting-what-lies-behind",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/b585cb91-ef80-4c32-8f56-b4d400da98b8/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "No matter what this year held or the next one holds, the Lord wants you to keep running the race and to stay focused on Him.",
+          "duration": "197",
+          "date": "2026-12-31T05:00:00+00:00"
+        },
         {
           "title": "A Passion to Know Christ",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/a-passion-to-know-christ",
@@ -236,17 +244,9 @@
           "summary": "Today we celebrate that the Word became flesh, defeated all darkness, and came to make us His own.",
           "duration": "207",
           "date": "2026-12-25T05:00:00+00:00"
-        },
-        {
-          "title": "Christmas Eve: God With Us",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/christmas-eve-god-with-us",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/9efc67f6-fde1-4a26-b0c0-b4d400dac831/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "The name Immanuel reminds us that God is near. Take some time to rest in that wonder.",
-          "duration": "178",
-          "date": "2026-12-24T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:16.193859+00:00",
+      "fetched": "2027-01-01T01:58:41.382596+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "The Brevity of Life",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/31/2026/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1231_v1even.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2026-12-31T08:00:00+00:00"
+        },
         {
           "title": "All Things Made New",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/30/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-25T08:00:00+00:00"
-        },
-        {
-          "title": "The Christmas Servant",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/24/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1224_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-24T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:16.659711+00:00",
+      "fetched": "2027-01-01T01:58:41.677856+00:00",
       "error": null
     },
     {
@@ -321,6 +321,14 @@
       "speaker": "David Platt · Radical",
       "kind": "listen",
       "items": [
+        {
+          "title": "Our Hope and Salvation (Psalm 65:5)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20326471-our-hope-and-salvation-psalm-65-5.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20326471-our-hope-and-salvation-psalm-65-5.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 65:5, David Platt praises God as our only hope for everything we need and desire in every facet of our lives. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make…",
+          "duration": "403",
+          "date": "2026-12-31T08:00:00+00:00"
+        },
         {
           "title": "Seeking God (Psalm 63:1–8)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325827-seeking-god-psalm-63-1-8.mp3",
@@ -368,17 +376,9 @@
           "summary": "In this episode of Pray the Word on Psalm 42:5, David Platt reminds us to turn to God for the encouragement we need for ourselves and others. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
           "duration": "386",
           "date": "2026-12-25T08:00:00+00:00"
-        },
-        {
-          "title": "Delight in God (Psalm 37:4)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20318255-delight-in-god-psalm-37-4.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20318255-delight-in-god-psalm-37-4.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 37:4, David Platt asks God to transform our hearts so our desires would align with his sovereign will. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus…",
-          "duration": "310",
-          "date": "2026-12-24T08:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:16.884614+00:00",
+      "fetched": "2027-01-01T01:58:41.879668+00:00",
       "error": null
     },
     {
@@ -387,6 +387,14 @@
       "speaker": "Costi Hinn",
       "kind": "listen",
       "items": [
+        {
+          "title": "Stop Counting to Three: What You're Really Teaching Your Kids | Costi Hinn + Ginger Hubbard",
+          "link": "https://www.buzzsprout.com/1447756/episodes/20319837-stop-counting-to-three-what-you-re-really-teaching-your-kids-costi-hinn-ginger-hubbard.mp3",
+          "audio": "https://www.buzzsprout.com/1447756/episodes/20319837-stop-counting-to-three-what-you-re-really-teaching-your-kids-costi-hinn-ginger-hubbard.mp3",
+          "summary": "Threatening, bribing, and counting to three may produce temporary results, but they don't address the heart. In this video, Costi Hinn and Ginger Hubbard explain why biblical parenting must go beyond outward behavior and teach children to pursue obedience that honors God. Ginger Hubbard's Resources:…",
+          "duration": "700",
+          "date": "2026-12-31T06:00:00+00:00"
+        },
         {
           "title": "THE STUDY: 5 Questions to Ask Before the New Year",
           "link": "https://www.buzzsprout.com/1447756/episodes/20322286-the-study-5-questions-to-ask-before-the-new-year.mp3",
@@ -418,17 +426,9 @@
           "summary": "Work is not a burden we have to endure but a privilege God has given us. In this video, Costi Hinn and Jonny Ardavanis discuss what it means to reflect the character of our working God, approach everyday responsibilities with purpose, and see even the most mundane tasks as opportunities to glorify Him. Order Jonny…",
           "duration": "2091",
           "date": "2026-12-17T18:00:00+00:00"
-        },
-        {
-          "title": "THE STUDY: How To Have Peace This Christmas",
-          "link": "https://www.buzzsprout.com/1447756/episodes/20260440-the-study-how-to-have-peace-this-christmas.mp3",
-          "audio": "https://www.buzzsprout.com/1447756/episodes/20260440-the-study-how-to-have-peace-this-christmas.mp3",
-          "summary": "The world offers many ideas of peace, but lasting peace begins with being reconciled to God. In this episode, Costi Hinn unpacks Isaiah's prophecy of the coming Messiah and explains how Jesus fulfilled His title as the Prince of Peace by bearing the punishment sinners deserved.",
-          "duration": "973",
-          "date": "2026-12-14T10:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-31T01:49:16.988831+00:00",
+      "fetched": "2027-01-01T01:58:41.936393+00:00",
       "error": null
     }
   ]
