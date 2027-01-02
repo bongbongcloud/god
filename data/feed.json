@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:58:41.936466+00:00",
+  "generated": "2027-01-02T02:06:55.685308+00:00",
   "sources": [
     {
       "id": "solid-joys",
@@ -7,6 +7,14 @@
       "speaker": "John Piper · Desiring God",
       "kind": "read",
       "items": [
+        {
+          "title": "Grace for the New Year",
+          "link": "https://feed.desiringgod.org/link/18331/17310900/grace-for-the-new-year",
+          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20180101-en-grace-for-the-new-year.mp3?ts=1777922975&year=2027",
+          "summary": "Be thankful for the past grace from the last year, and be confident in the future grace for the new year.",
+          "duration": "00:02:35",
+          "date": "2027-01-01T10:00:00+00:00"
+        },
         {
           "title": "Death Rehearsal",
           "link": "https://feed.desiringgod.org/link/18331/17310901/death-rehearsal",
@@ -54,17 +62,9 @@
           "summary": "Christ’s death was judgment on him because he bore our sins (not his own), and it was mercy toward us who trust him.",
           "duration": "00:08:16",
           "date": "2026-12-26T10:00:00+00:00"
-        },
-        {
-          "title": "Three Christmas Presents",
-          "link": "https://feed.desiringgod.org/link/18331/17310907/three-christmas-presents",
-          "audio": "https://media.blubrry.com/3817474/audio.desiringgod.org/20171225-en-three-christmas-presents.mp3?ts=1775569365&year=2026",
-          "summary": "Jesus offers you a clear purpose for living, hope that your failures will be forgiven, and help in your fight against sin.",
-          "duration": "00:07:54",
-          "date": "2026-12-25T10:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:39.801808+00:00",
+      "fetched": "2027-01-02T02:06:49.853828+00:00",
       "error": null
     },
     {
@@ -122,7 +122,7 @@
           "date": "2026-12-17T11:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:40.880696+00:00",
+      "fetched": "2027-01-02T02:06:53.946763+00:00",
       "error": null
     },
     {
@@ -131,6 +131,14 @@
       "speaker": "Tim Keller",
       "kind": "listen",
       "items": [
+        {
+          "title": "Marked as Possession",
+          "link": "http://podcast.gospelinlife.com/e/marked-as-possession-1798384760/",
+          "audio": "https://mcdn.podbean.com/mf/web/ktuua8vm42ehyn96/270101_MarkedAsPossession.mp3",
+          "summary": "Many people say they don’t believe in Christianity. But in all my years as a minister, I’ve seldom talked to anybody who rejected Christianity and actually knew what they rejected. If you’re uninterested in Christianity, you need to know what it is you’re rejecting. And if you are a Christian, you need to figure out…",
+          "duration": "2278",
+          "date": "2027-01-01T11:00:00+00:00"
+        },
         {
           "title": "Safe in the Plan",
           "link": "http://podcast.gospelinlife.com/e/safe-in-the-plan-1798136593/",
@@ -170,17 +178,9 @@
           "summary": "What little we learn about Joseph tells us he’s a pretty admirable guy. On one hand, he’s faithful to the law of God, but on the other hand, he’s not self-righteous or punitive. He doesn’t want to expose Mary, so he plans to break their engagement quietly. But then he gets a revelation in a dream from the angel of…",
           "duration": "2186",
           "date": "2026-12-21T11:00:00+00:00"
-        },
-        {
-          "title": "The Mothers of Jesus",
-          "link": "http://podcast.gospelinlife.com/e/the-mothers-of-jesus/",
-          "audio": "https://mcdn.podbean.com/mf/web/2qh4bbyjg28rm87m/261218_TheMothersOfJesus.mp3",
-          "summary": "Genealogies are boring to us. As modern readers, our eyes start to glaze over and we ask, “When will we get to some action?” But not only was the genealogy of Jesus incredibly interesting to ancient people, but it will be to us too, if we think about its multiple meanings. We don’t understand the significance of it,…",
-          "duration": "2353",
-          "date": "2026-12-18T14:43:43+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:41.049470+00:00",
+      "fetched": "2027-01-02T02:06:54.497839+00:00",
       "error": null
     },
     {
@@ -189,6 +189,14 @@
       "speaker": "Charles Stanley · In Touch Ministries",
       "kind": "listen",
       "items": [
+        {
+          "title": "Throne of Glory",
+          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/throne-of-glory",
+          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/88d3a4f9-783a-4938-bbba-b50d0119ac46/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
+          "summary": "God’s holiness isn’t a wall that keeps us out; it’s an invitation to come near.",
+          "duration": "188",
+          "date": "2027-01-01T05:00:00+00:00"
+        },
         {
           "title": "Forgetting What Lies Behind",
           "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/forgetting-what-lies-behind",
@@ -236,17 +244,9 @@
           "summary": "The Lord’s grace didn’t stop at the cross. Jesus is seated on the throne of victory, interceding for us every day.",
           "duration": "137",
           "date": "2026-12-26T05:00:00+00:00"
-        },
-        {
-          "title": "Christmas Day: The Word Made Flesh",
-          "link": "https://omny.fm/shows/in-touch-ministries-daily-devotions/christmas-day-the-word-made-flesh",
-          "audio": "https://traffic.omny.fm/d/clips/7237c071-cd56-4495-998a-b23d00f69e8d/87d53d0c-9dc6-4151-b94e-b26701575b7f/a6a17471-262d-4c98-9c3e-b4d400daa9da/audio.mp3?utm_source=Podcast&in_playlist=20bba2fb-121b-493a-b694-b26701575b98",
-          "summary": "Today we celebrate that the Word became flesh, defeated all darkness, and came to make us His own.",
-          "duration": "207",
-          "date": "2026-12-25T05:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:41.382596+00:00",
+      "fetched": "2027-01-02T02:06:54.847972+00:00",
       "error": null
     },
     {
@@ -255,6 +255,14 @@
       "speaker": "Alistair Begg · Truth For Life daily devotional",
       "kind": "read",
       "items": [
+        {
+          "title": "The God of Hope",
+          "link": "https://www.truthforlife.org/devotionals/alistair-begg/1/1/2027/",
+          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/0101_v2odd.mp3",
+          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
+          "duration": "",
+          "date": "2027-01-01T08:00:00+00:00"
+        },
         {
           "title": "The Brevity of Life",
           "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/31/2026/",
@@ -302,17 +310,9 @@
           "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
           "duration": "",
           "date": "2026-12-26T08:00:00+00:00"
-        },
-        {
-          "title": "Come, Adore on Bended Knee",
-          "link": "https://www.truthforlife.org/devotionals/alistair-begg/12/25/2026/",
-          "audio": "https://tflmedia-new.s3.amazonaws.com/TFLDevo_Podcast/1225_v1even.mp3",
-          "summary": "----------------------------------------- To read along with the audio, visit Truth For Life's Today page. You can also purchase print copies of Alistair Begg's daily devotionals. Volume One is used during even-numbered years; Volume Two is used during odd-numbered years. Devotional material is taken from the Truth…",
-          "duration": "",
-          "date": "2026-12-25T08:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:41.677856+00:00",
+      "fetched": "2027-01-02T02:06:55.215873+00:00",
       "error": null
     },
     {
@@ -322,63 +322,63 @@
       "kind": "listen",
       "items": [
         {
+          "title": "Perfect Timing (Psalm 69:3, 13)",
+          "link": "https://www.buzzsprout.com/112848/episodes/20326524-perfect-timing-psalm-69-3-13.mp3",
+          "audio": "https://www.buzzsprout.com/112848/episodes/20326524-perfect-timing-psalm-69-3-13.mp3",
+          "summary": "In this episode of Pray the Word on Psalm 69:13, David Platt encourages us to trust God as we wait for the fulfillment of his purposes. Explore more content from Radical.",
+          "duration": "350",
+          "date": "2027-01-01T08:00:00+00:00"
+        },
+        {
           "title": "Our Hope and Salvation (Psalm 65:5)",
           "link": "https://www.buzzsprout.com/112848/episodes/20326471-our-hope-and-salvation-psalm-65-5.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20326471-our-hope-and-salvation-psalm-65-5.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 65:5, David Platt praises God as our only hope for everything we need and desire in every facet of our lives. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make…",
-          "duration": "403",
+          "summary": "In this episode of Pray the Word on Psalm 65:5, David Platt praises God as our only hope for everything we need and desire in every facet of our lives. Explore more content from Radical.",
+          "duration": "358",
           "date": "2026-12-31T08:00:00+00:00"
         },
         {
           "title": "Seeking God (Psalm 63:1–8)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325827-seeking-god-psalm-63-1-8.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20325827-seeking-god-psalm-63-1-8.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 63:1–8, David Platt encourages us to seek God and his Kingdom above anything else. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
-          "duration": "360",
+          "summary": "In this episode of Pray the Word on Psalm 63:1–8, David Platt encourages us to seek God and his Kingdom above anything else. Explore more content from Radical.",
+          "duration": "316",
           "date": "2026-12-30T08:00:00+00:00"
         },
         {
           "title": "Freedom from Fear (Psalm 56:3–4)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325768-freedom-from-fear-psalm-56-3-4.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20325768-freedom-from-fear-psalm-56-3-4.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 56:3–4, David Platt asks God to help us to live in freedom from fear. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere together. Learn…",
-          "duration": "447",
+          "summary": "In this episode of Pray the Word on Psalm 56:3–4, David Platt asks God to help us to live in freedom from fear. Explore more content from Radical.",
+          "duration": "403",
           "date": "2026-12-29T08:00:00+00:00"
         },
         {
           "title": "A Clean Heart (Psalm 51:10)",
           "link": "https://www.buzzsprout.com/112848/episodes/20325733-a-clean-heart-psalm-51-10.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20325733-a-clean-heart-psalm-51-10.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 51:10, David Platt reflects on the need for God to cleanse our hearts and renew our spirits. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "415",
+          "summary": "In this episode of Pray the Word on Psalm 51:10, David Platt reflects on the need for God to cleanse our hearts and renew our spirits. Explore more content from Radical.",
+          "duration": "370",
           "date": "2026-12-28T08:00:00+00:00"
         },
         {
           "title": "Lay Aside Pride (Psalm 49:20)",
           "link": "https://www.buzzsprout.com/112848/episodes/20319481-lay-aside-pride-psalm-49-20.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20319481-lay-aside-pride-psalm-49-20.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 49:20, David Platt reminds us that our only boast should be knowing God through Jesus Christ. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "384",
+          "summary": "In this episode of Pray the Word on Psalm 49:20, David Platt reminds us that our only boast should be knowing God through Jesus Christ. Explore more content from Radical.",
+          "duration": "340",
           "date": "2026-12-27T08:00:00+00:00"
         },
         {
           "title": "Our Righteous King (Psalm 45:6)",
           "link": "https://www.buzzsprout.com/112848/episodes/20319086-our-righteous-king-psalm-45-6.mp3",
           "audio": "https://www.buzzsprout.com/112848/episodes/20319086-our-righteous-king-psalm-45-6.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 45:6, David Platt reminds us that Jesus is the perfectly righteous King we need. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known everywhere…",
-          "duration": "390",
+          "summary": "In this episode of Pray the Word on Psalm 45:6, David Platt reminds us that Jesus is the perfectly righteous King we need. Explore more content from Radical.",
+          "duration": "346",
           "date": "2026-12-26T08:00:00+00:00"
-        },
-        {
-          "title": "Finding Hope in God (Psalm 42:5)",
-          "link": "https://www.buzzsprout.com/112848/episodes/20318609-finding-hope-in-god-psalm-42-5.mp3",
-          "audio": "https://www.buzzsprout.com/112848/episodes/20318609-finding-hope-in-god-psalm-42-5.mp3",
-          "summary": "In this episode of Pray the Word on Psalm 42:5, David Platt reminds us to turn to God for the encouragement we need for ourselves and others. By December 31st, Radical is trusting God to provide $4.8 million to fund 133 projects across 47 countries in 2027. Every gift is doubled up to $750,000. Let's make Jesus known…",
-          "duration": "386",
-          "date": "2026-12-25T08:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:41.879668+00:00",
+      "fetched": "2027-01-02T02:06:55.528072+00:00",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
           "date": "2026-12-17T18:00:00+00:00"
         }
       ],
-      "fetched": "2027-01-01T01:58:41.936393+00:00",
+      "fetched": "2027-01-02T02:06:55.685228+00:00",
       "error": null
     }
   ]
